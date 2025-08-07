@@ -1,0 +1,171 @@
+﻿Question,Answer,Label
+What is the purpose of adding steam to the carbon bed during gasification?,To moderate the temperature and facilitate the production of hydrogen in the product gas through the carbon-steam reaction.,Cooling and refrigeration
+Describe the cooling process of raw gas exiting the Shell gasifier.,"The raw gas is quenched from its high temperature to approximately 900°C at the top of the gasifier by introducing a recycle stream of cooled, ash-free gas, before being directed to a convective syngas cooler.",Cooling and refrigeration
+How is raw syngas cooled in the IGCC power plant?,Raw syngas is cooled to approximately 370°C in a vertical firetube syngas cooler.,Cooling and refrigeration
+What are the typical applications of circulating fluidized-bed (CFB) boilers in coal power plants?,"Circulating fluidized-bed boilers are employed for the efficient combustion of low-grade coal, reducing pollutant emissions and allowing for flexible fuel utilization in power generation.",Cooling and refrigeration
+How did the Little Ice Age influence winter conditions in London during Elizabeth I’s era?,"- Winters became longer and more severe.  
+- The River Thames froze over periodically, such as during the winter of 1564–1565.  
+- Londoners held ice fairs on the Thames, selling food and entertainment.  
+- These fairs became more elaborate over subsequent centuries.",Cooling and refrigeration
+What technological development enabled factories to operate during nighttime hours in the 19th century?,"The development of coal gas lighting, which utilized coal heating to produce gas for illuminating factory interiors.",Cooling and refrigeration
+What were the initial perceptions and subsequent reasons for the widespread adoption of domestic coal stoves?,"Initially, coal stoves were disliked because they concealed the fire and replaced the traditional open hearth; however, their fuel efficiency and convenience led to their widespread adoption after the Civil War.",Cooling and refrigeration
+"What is 'grid integration' in renewable energy systems, and what challenge does it present?","Grid integration involves incorporating intermittent renewable energy sources into the electrical grid; it presents challenges related to maintaining grid reliability, which necessitates widespread deployment of energy-storage technologies.",Cooling and refrigeration
+What is the conversion factor from centipoise to pascal seconds (Pa·s)?,Multiply by 0.001.,Cooling and refrigeration
+How does the wet screening factor ($f_w$) influence capacity calculations?,"The wet screening factor, $f_w$, accounts for the additional spray water (typically 3–5 gallons per minute per cubic yard of feed) introduced to the feed chute during screening. This added water improves screening efficiency, especially for damp or sticky materials, and influences capacity calculations by effectively increasing the throughput capacity of the screening operation.",Cooling and refrigeration
+What is a common design feature of a fluidized bed dryer used for coal processing?,"It typically features a chamber that is circular or rectangular with a grate floor designed to promote uniform fluidization, characterized by a high pressure drop across the grate.",Cooling and refrigeration
+Why is controlling the open area percentage of the grate important in a fluidized bed dryer?,"To influence the uniformity and quality of fluidization, prevent dead zones, reduce the risk of fires, ensure proper drying, and facilitate effective material transport.",Cooling and refrigeration
+How does the open area percentage of the grate affect the pressure drop in a fluidized bed dryer?,"An increase in open area percentage generally leads to a decrease in pressure drop across the bed, as illustrated in the relevant characteristic curves.",Cooling and refrigeration
+Why is the chamber height in a fluidized bed dryer typically more than twice the grate length?,To establish a disengagement height that minimizes particle entrainment and ensures uniform exit temperature of both the gas and coal particles.,Cooling and refrigeration
+How is the superficial velocity in a fluidized bed dryer calculated?,"By dividing the volumetric airflow rate of air by the grate area, or more commonly, by using the mass flow rate of air per unit grate area, such as 55 lb/min/ft².",Cooling and refrigeration
+What is the typical temperature range for optimal flotation recovery?,The optimal flotation recovery occurs within a temperature range of approximately 59°F (15°C) to 104°F (40°C).,Cooling and refrigeration
+How does temperature influence the volume of froth produced by pine oil?,The volume of froth increases as the temperature rises.,Cooling and refrigeration
+How does temperature influence the aeration time during flotation with pine oil?,The aeration time decreases as temperature increases.,Cooling and refrigeration
+What is the effect of low temperature on the surface tension and solubility of pine oil?,"Low temperature results in higher viscosity and surface tension, leading to lower solubility.",Cooling and refrigeration
+How does temperature variation affect flotation recovery when using aliphatic alcohols?,Recovery varies significantly with temperature; it is optimal within a specific temperature range and decreases outside this range.,Cooling and refrigeration
+How does the effect of temperature on flotation recovery differ when using reagents like kerosene compared to aliphatic alcohols?,"Recovery with kerosene is independent of temperature, whereas recovery with aliphatic alcohols is temperature-dependent.",Cooling and refrigeration
+What are the typical length proportions and temperature ranges of the drying and heating sections in a wet process kiln?,"The drying section constitutes approximately 20–30% of the kiln length with gas temperatures between $200^\circ\mathrm{C}$ and $260^\circ\mathrm{C}$. The heating section accounts for about 30% of the kiln length, where temperatures increase from around $100^\circ\mathrm{C}$ up to $900^\circ\mathrm{C}$.",Cooling and refrigeration
+What is the function of the large cooler positioned immediately after the cement clinker kiln?,The cooler reduces the clinker temperature from approximately 1000°C to about 150°C by forcing air through a bed of clinker via perforated plates. This process prevents the reversal of chemical reactions and the loss of tricalcium silicate during cooling.,Cooling and refrigeration
+Why is rapid cooling of clinker advantageous compared to slow cooling?,"Rapid cooling quickly solidifies the liquid phase within the clinker, preventing the dissolution and subsequent loss of tricalcium silicate, which is essential for achieving desired cement strength.",Cooling and refrigeration
+What methods are used for capturing CO₂ emissions from coal power plants?,Techniques such as Carbon Capture and Storage (CCS) and Carbon Capture and Processing (CCP) are employed to mitigate CO₂ emissions from coal-fired power plants.,Cooling and refrigeration
+What is the primary objective of coal drying in modern mining operations?,"To reduce the moisture content of coal, thereby decreasing CO₂ emissions during combustion and lowering transportation costs due to reduced weight.",Cooling and refrigeration
+How does moisture content in coal affect the efficiency of power generation and CO₂ emissions?,"Elevated moisture levels require additional energy to vaporize water during combustion, which diminishes power plant efficiency and results in higher CO₂ emissions per unit of electricity generated; drying coal prior to use can alleviate these effects.",Cooling and refrigeration
+Why is reliance on sub-critical coal-fired power plants a concern in terms of environmental and resource efficiency?,Sub-critical coal-fired power plants have higher water consumption and are less environmentally efficient compared to modern ultra-supercritical plants.,Cooling and refrigeration
+What technological advancements in coal combustion are discussed?,"Developments include fluidized bed combustion, coal-liquid mixture combustion, and the implementation of combined cycle systems.",Cooling and refrigeration
+How did industrial energy use per unit output change in the United States between 1960 and 1980?,It decreased from an index value of 100 in 1960 to 71 in 1980,Cooling and refrigeration
+"How many cooling towers are employed in the plant, and what are their dimensions?","Four cooling towers; height 151 m, bottom diameter 105 m, natural draught type.",Cooling and refrigeration
+What methane dilution capacities have laboratory tests shown for high-pressure spray fans operating at 100 psi and 150 psi?,115 cfm at 100 psi and 135 cfm at 150 psi.,Cooling and refrigeration
+What are the requirements for achieving full performance of a spray fan system in terms of line curtain airflow and water pressure?,"A line curtain airflow of 15,000 cfm or more and operation at high water pressure are required.",Cooling and refrigeration
+What are the three main heat transfer requirements within a steam generator for turbine cycle operation?,"The three primary heat transfer requirements are: 1) converting feedwater into steam, 2) superheating the steam, and 3) reheating the steam after it has expanded in the high-pressure turbine.",Cooling and refrigeration
+What is a typical application of forced circulation in waste heat boilers (HRSG)?,It enhances heat transfer from waste gases by increasing the heat transfer coefficient in the riser.,Cooling and refrigeration
+"What are the typical gas and water velocities in heat exchangers, and what are the limiting factors for these velocities?","Typical velocities are approximately:
+- Gas-side (flue gas): about **10–12 m/s**  
+- Water-side: limited to **1–1.2 m/s**  
+These velocity limits are established to optimize heat transfer efficiency while minimizing erosion and mechanical wear.",Cooling and refrigeration
+How does attemperation control reduce steam temperature in a boiler system?,"By removing energy from the steam through heat exchange or spray water injection, thereby decreasing the steam temperature.",Cooling and refrigeration
+Describe the process of steam temperature regulation using a spray-type attemperator.,"High-velocity steam mixes with high-purity water sprayed into the venturi throat, vaporizing and cooling the steam; the spray water flow is regulated to maintain a consistent steam temperature.",Cooling and refrigeration
+"What cooling method is employed for large electrical generators, and what are the benefits of using hydrogen as the cooling medium?","Large generators are cooled using hydrogen, which offers superior thermal properties such as higher specific heat and thermal conductivity compared to air. These properties enable reduced windage losses and more effective cooling.",Cooling and refrigeration
+"How does increasing hydrogen pressure influence generator losses, and what is the approximate specific heat capacity of hydrogen relative to water?","Increasing hydrogen pressure (e.g., to 2 bar) decreases generator losses. The specific heat capacity of hydrogen is approximately 1.55 kJ/kg·K, which is about 3.47 times greater than that of water.",Cooling and refrigeration
+"What is the rate of heat removal from the armature during hydrogen cooling, and which parameters does it depend on?","The heat removal rate is given by \( \tilde{\omega}_g \tilde{c}_p (\tilde{t}_e - \tilde{t}_i) \), where it depends on the mass flow rate of hydrogen \( \mathfrak{Q}_\sharp \), and the inlet and exit temperatures \( t_i \) and \( t_e \).",Cooling and refrigeration
+What are the typical ranges for the temperature difference ($\Delta t_{j}$) and the terminal temperature difference (TTD) in condenser operation?,"The temperature difference $\Delta t_{j}$ generally ranges from 11°C to 17°C, while the TTD should not be less than 30°C.",Cooling and refrigeration
+How is the surface area ($A_0$) of a condenser related to the heat transfer rate and temperature difference?,"The surface area is calculated using the relation:
+$$A _ { 0 } = \frac { \tilde { w } _ { s } ( h _ { 2 } - h _ { 2 } ) } { U _ { 0 } \Delta t _ { lm } }$$",Cooling and refrigeration
+"What is the typical number of tubes in a modern utility condenser, and what are their approximate outer diameters?","A modern utility condenser can contain up to approximately 50,000 tubes, each with an outer diameter of about 22–23 mm.",Cooling and refrigeration
+How is the water flow rate ($\omega_s$) through the condenser tubes calculated?,"The water flow rate is given by:
+$$\omega _ { s } = \left( \pi \frac { d _ { t } ^ { 2 } }{ 4 } \right) \rho F'$$  
+where $d_t$ is the tube diameter, $\rho$ is the water density, and $F'$ is the water velocity.",Cooling and refrigeration
+What are the main components contributing to pressure drop in a condenser?,"The pressure drop arises from (1) the pressure loss in the water boxes and (2) the frictional pressure drop within the tubes, which can be calculated as:
+$$\left( \frac{f L}{d} \right) \times \frac{\rho V^2}{2}$$",Cooling and refrigeration
+How is the pumping power ($\bar{P}$) related to the water flow rate and pressure head in a condenser system?,"The pumping power is expressed as:  
+$$\bar{P} = \frac{\bar{\omega}_{c} \, \Delta p}{\bar{\rho}}$$  
+where $\Delta p$ represents the total pressure head that must be overcome, including losses, and $\bar{\omega}_{c}$ is the volumetric flow rate of water.",Cooling and refrigeration
+What are the two main types of cooling towers used in thermal power plants?,Wet cooling towers and dry cooling towers.,Cooling and refrigeration
+How does a wet cooling tower transfer heat from the process fluid to the environment?,"By spraying water over fill material to promote evaporation and mixing with air, which results in cooling of the water.",Cooling and refrigeration
+To what minimum temperature can water be cooled in a wet cooling tower?,"To the adiabatic saturation temperature, also known as the wet bulb temperature of the ambient air.",Cooling and refrigeration
+Which parameters are used to evaluate the performance of a cooling tower?,"Approach, range, and cooling efficiency.",Cooling and refrigeration
+How is the approach temperature of a cooling tower defined and calculated?,"As the difference between the cooled water exit temperature and the ambient air's wet bulb temperature:  
+$$
+\text{Approach} = t_{E} - t_{WB}
+$$",Cooling and refrigeration
+How is the cooling range (R) in a cooling tower defined mathematically?,"The cooling range is defined as the difference between the inlet and outlet water temperatures:  
+$$ R \equiv t_{C1} - t_{C2} $$",Cooling and refrigeration
+What is the formula for cooling efficiency (\(\eta_{cooling}\)) in a cooling tower?,"Cooling efficiency is given by the ratio of the temperature difference between the inlet and outlet water to the temperature difference between the inlet water and the ambient wet bulb temperature:  
+$$ \eta_{cooling} = \frac{t_{C1} - t_{C2}}{t_{C1} - t_{wb}} $$",Cooling and refrigeration
+What are the two main types of mechanical draught cooling towers?,The two main types are forced draught (FD) and induced draught (ID) cooling towers.,Cooling and refrigeration
+In what climatic conditions are natural draught cooling towers typically employed?,"They are typically used in cool, humid climates with low wet bulb temperatures, during heavy winter loads, or when a wide range of water flow rates is required.",Cooling and refrigeration
+What are the main disadvantages of dry cooling towers compared to wet cooling towers?,"They exhibit lower thermal efficiency, higher turbine exhaust pressure, and reduced overall cycle efficiency.",Cooling and refrigeration
+What is the formula for the heat transfer rate $Q$ in a cooling tower?,"The heat transfer rate is given by:  
+$$Q = U_0 A_0 \Delta t_{1..m} = i_{v_s} (h_2 - h_3)$$  
+where:  
+- $U_0$ is the overall heat transfer coefficient,  
+- $A_0$ is the heat exchange area,  
+- $\Delta t_{1..m}$ is the temperature difference across the heat exchange process,  
+- $i_{v_s}$ is the specific volume flow rate of the vapor,  
+- $h_2$ and $h_3$ are the specific enthalpies at respective points in the process.",Cooling and refrigeration
+"How is the volumetric flow rate of vaporized water, $\omega_c$, calculated in a cooling tower?","The volumetric flow rate of vaporized water is calculated as:  
+$$\omega_c = n \times \frac{\pi}{4} d_i^2 \times \rho \times V$$  
+where:  
+- $n$ is the number of nozzles,  
+- $d_i$ is the diameter of each nozzle,  
+- $\rho$ is the density of water vapor,  
+- $V$ is the velocity of vapor flow.  
+A typical value for $\omega_c$ is approximately 5855.2 kg/s.",Cooling and refrigeration
+What is the approximate number of nozzles $n$ required for a cooling tower with specified parameters?,"The number of nozzles is approximately:  
+$$n = \frac{5.8552 \times 10^6}{524.41 \times \pi \times 1.8} \approx 7898$$  
+where the numerator and denominator are derived from the system's flow and geometric parameters.",Cooling and refrigeration
+What is the cross-sectional area $A_{ia}$ of the inlet air in a cooling tower with $n$ nozzles each of diameter $d_i$?,"The inlet air cross-sectional area is:  
+$$A_{ia} = \frac{n \pi d_i^2}{4}$$  
+which evaluates to approximately 13065 m² given the specified parameters.",Cooling and refrigeration
+How is the length $l$ of the cooling tower determined from the inlet area?,"The tower length is calculated as:  
+$$l = \frac{A_{ia}}{n \pi d_i}$$  
+which results in approximately 20.73 meters based on the inlet area and nozzle dimensions.",Cooling and refrigeration
+What is the temperature of water leaving the cooling tower in the example?,"The temperature of water leaving the tower, \( t_{w_j} \), is 21.8°C.",Cooling and refrigeration
+"How is the approach temperature in a cooling tower defined, and what is its value in the example?","The approach temperature is the difference between the water temperature leaving the tower and the inlet air dry-bulb temperature, calculated as:",Cooling and refrigeration
+How is the fraction of water evaporated in a cooling tower determined?,"The fraction of water evaporated, \( x \), is calculated using the mass flow rate of dry air and the change in water vapor content:",Cooling and refrigeration
+What is the initial relative humidity of the air entering the cooling tower in the example?,The initial relative humidity of the inlet air is 60%.,Cooling and refrigeration
+At what pressure does the pressure remain constant throughout the cooling tower in the example?,The pressure remains constant at 1.013 bar throughout the tower.,Cooling and refrigeration
+What are the primary functions of a condenser in a steam power plant?,The functions of a condenser are to condense exhaust steam from the turbine and to maintain a vacuum for efficient operation.,Cooling and refrigeration
+Why is the temperature rise of cooling water restricted in a condenser?,"To prevent excessive temperature increase that reduces the temperature difference for heat transfer, thereby decreasing condenser efficiency.",Cooling and refrigeration
+What are the different types of condensers used in steam power plants?,"The types of condensers include spray condensers, barometric condensers, surface condensers, single-pass condensers, and two-pass condensers.",Cooling and refrigeration
+Describe a spray condenser and its typical application.,"A spray condenser sprays cooling water directly onto the steam to condense it, and it is typically used in small power plants or applications with space constraints.",Cooling and refrigeration
+Why is the bulk temperature of the condensate typically lower than the saturation temperature?,"Due to subcooling effects and heat losses, the condensate temperature is slightly below the saturation temperature.",Cooling and refrigeration
+"Why is condensate subcooling undesirable, and how can it be mitigated?",Subcooling reduces the cycle's efficiency; it can be minimized through proper condenser design and maintaining optimal operating conditions.,Cooling and refrigeration
+What is the primary function of a cooling tower?,"To dissipate excess heat from circulating water through evaporative cooling, thereby reducing the water temperature.",Cooling and refrigeration
+Describe the operation of a cooling tower.,"Hot water is distributed over fill material to maximize surface area; air flows upward through the fill, promoting evaporation of water and heat removal from the system.",Cooling and refrigeration
+What is the purpose of fill material in a cooling tower?,"To increase the contact surface area between water and air, thereby improving the efficiency of evaporative cooling.",Cooling and refrigeration
+Define evaporative cooling.,"Evaporative cooling is a process in which water loses heat through evaporation, resulting in a decrease in its temperature and thereby cooling the circulating water in cooling towers.",Cooling and refrigeration
+What is the minimum temperature to which water can be cooled in a cooling tower?,"The minimum achievable temperature is the wet-bulb temperature of the ambient air, which represents the lowest temperature attainable through evaporative cooling.",Cooling and refrigeration
+"How are the approach, range, and cooling efficiency of a cooling tower defined?","- **Approach:** The temperature difference between the cooled water leaving the tower and the wet-bulb temperature of the ambient air, i.e.,  
+  $$ \text{Approach} = T_{\text{outlet}} - T_{\text{wet-bulb}} $$
+- **Range:** The temperature difference between the inlet and outlet water temperatures, i.e.,  
+  $$ \text{Range} = T_{\text{inlet}} - T_{\text{outlet}} $$
+- **Cooling efficiency:** The ratio of the actual temperature drop to the maximum possible temperature drop, expressed as:  
+  $$ \eta = \frac{T_{\text{inlet}} - T_{\text{outlet}}}{T_{\text{inlet}} - T_{\text{wet-bulb}}} \times 100\% $$",Cooling and refrigeration
+What are the main types of cooling towers?,"The main types include natural draft cooling towers, mechanical draft cooling towers (which encompass forced draft and induced draft types), cross-flow cooling towers, and counter-flow cooling towers.",Cooling and refrigeration
+Describe an induced draft (FD) cooling tower and its advantages and disadvantages.,"An induced draft cooling tower uses a fan located at the top to draw air upward through the fill, enhancing heat transfer efficiency.  
+- **Advantages:** High efficiency, good control over cooling performance, and effective air circulation.  
+- **Disadvantages:** Higher initial capital cost and increased mechanical complexity.",Cooling and refrigeration
+Why are induced draft (ID) cooling towers preferred in utility power plants?,"Because they provide better control of air flow, higher cooling efficiency, and produce less noise compared to other cooling tower types.",Cooling and refrigeration
+What are the primary advantages of mechanical draught cooling towers?,"They offer enhanced airflow control, higher cooling efficiency, and the capability to operate effectively under various environmental conditions.",Cooling and refrigeration
+How do cross-flow and counter-flow cooling towers differ in their airflow and heat transfer mechanisms?,"In cross-flow towers, air flows perpendicular to the water flow, whereas in counter-flow towers, air flows upward against the descending water, resulting in different heat transfer efficiencies.",Cooling and refrigeration
+"What is a natural draught cooling tower, and why is its shape typically hyperbolic?",A natural draught cooling tower relies on buoyancy-driven airflow for cooling; its hyperbolic shape enhances natural draft and structural stability.,Cooling and refrigeration
+Under what conditions is a natural draught cooling tower an appropriate choice?,When low operating costs and environmental considerations favor passive cooling methods that do not require fans.,Cooling and refrigeration
+"What is a dry cooling tower, and in what situations is it typically used?",A dry cooling tower cools water primarily through air contact without significant evaporation; it is recommended in water-scarce environments.,Cooling and refrigeration
+What are the main types of dry cooling towers?,The main types are indirect dry cooling towers and hybrid towers that combine dry and wet cooling methods.,Cooling and refrigeration
+Describe an indirect dry cooling tower that employs a direct contact spray condenser.,"It uses a spray condenser where the refrigerant (e.g., ammonia) directly contacts water, allowing heat transfer without water evaporation.",Cooling and refrigeration
+How is the heat transfer rate from the cladding surface to the coolant expressed in terms of the heat transfer coefficient and temperature difference?,"The heat transfer rate is $\displaystyle Q = h \, 2\pi (a + b) \, (T_s - T_c)$, where $T_s$ is the surface temperature and $T_c$ is the coolant temperature.",Cooling and refrigeration
+What is the correlation for the Nusselt number in liquid metals?,"The Nusselt number is given by  
+$$\text{Nu} = 7 + 0.025 \times (\text{Pe})^{0.8}$$  
+where \(\text{Pe}\) is the Peclet number.",Cooling and refrigeration
+Why is cooling essential in a diesel engine used in coal mining power plants?,"Cooling prevents excessive temperature rise in components such as cylinder walls and pistons—temperatures inside the cylinder can reach up to approximately 2750°C—by maintaining external temperatures within safe limits, thus avoiding damage and ensuring reliable operation.",Cooling and refrigeration
+What are the consequences of high engine temperatures on exhaust valves and combustion stability in a diesel engine?,"Elevated engine temperatures can cause exhaust valves to become excessively hot, increasing the risk of pre-ignition and detonation (knocking), thereby affecting combustion stability.",Cooling and refrigeration
+How does elevated cylinder head temperature impact the engine's volumetric efficiency and power output?,"Higher cylinder head temperatures reduce volumetric efficiency, which in turn decreases the engine's power output.",Cooling and refrigeration
+What are the primary methods used to cool a diesel engine?,The two main cooling methods are (i) air cooling and (ii) water cooling.,Cooling and refrigeration
+"In which type of engines is air cooling typically employed, and what methods are used to enhance heat transfer?","Air cooling is typically employed in small engines, where fins are provided to increase the heat transfer surface area.",Cooling and refrigeration
+"What cooling method is used in large diesel engines, and how is heat removed from the engine components?","Large diesel engines are water cooled. The cylinder and cylinder head are enclosed in a water jacket connected to a radiator, where water absorbs heat from the engine and is cooled before recirculation.",Cooling and refrigeration
+Describe the thermosiphon cooling method used in engine cooling systems.,"Water circulation is driven by density differences caused by temperature variations, with flow resulting from natural convection due to density-induced buoyancy, but the flow rate is typically slow and may be insufficient for effective cooling.",Cooling and refrigeration
+How does forced cooling by a pump operate in engine cooling systems?,"A pump, driven by the engine, forces coolant to circulate through the system, ensuring effective heat removal under all operating conditions. However, this can lead to overcooling and low-temperature corrosion caused by acids formed in the coolant.",Cooling and refrigeration
+What is the role of a thermostat in an engine cooling system?,A thermostat regulates coolant flow to maintain the desired engine temperature and prevents overcooling by opening or closing to control coolant circulation.,Cooling and refrigeration
+Explain the pressurized water cooling method and its typical pressure range.,The pressurized water cooling method maintains a water pressure typically between 1.5 and 2 bar to enhance heat transfer efficiency in the radiator. A pressure relief valve is used to prevent pressure drops or the formation of a vacuum within the cooling system.,Cooling and refrigeration
+Describe evaporative cooling in diesel engines.,"Evaporative cooling involves allowing water to evaporate from the cylinder walls, absorbing latent heat and thereby reducing temperature. The coolant remains in a liquid state within the cooling circuit, while the vapor produced is separated and condensed in a separate vessel.",Cooling and refrigeration
+How is the heat loss to jacket cooling water calculated in the system?,Heat lost to jacket cooling water = 0.0623 × 1.04 × (97 - 30) + (560 / 3600) × 4.187 × 38 = 45.1 kW,Cooling and refrigeration
+How much energy is carried away by cooling water during the trial?,"The energy carried away by cooling water is 16,748 kJ.",Cooling and refrigeration
+What is the total energy carried away by exhaust gases during the trial?,"The energy carried away by exhaust gases is 18,887 kJ.",Cooling and refrigeration
+What are the initial temperature and specific enthalpy of the working fluid in the system?,"Temperature: 20°C  
+Specific enthalpy: 293 kJ/kg",Cooling and refrigeration
+Explain the principle of sensible heat storage in solar thermal systems.,Sensible heat storage involves storing thermal energy in an insulated medium—such as water or porous solids like pebbles or rocks—where heat is stored as a temperature increase. The stored heat can be retrieved later by extracting the sensible temperature change.,Cooling and refrigeration
+What is the purpose of a 'Cooling tower' in a coal-fired power plant?,"A cooling tower removes excess heat from the condenser cooling water by transferring heat to the atmosphere, thereby maintaining the desired operating temperature of the condenser.",Cooling and refrigeration
+What should an air quality management plan include?,"It should encompass multiple alternatives to maintain air quality, an evaluation of effects from project activities, and cost estimates with an accuracy of ±15% for both capital and operational expenses.",Cooling and refrigeration
+What is the typical temperature of compressed air after passing through an aftercooler when the inlet temperature is 90°C?,Approximately 35–40°C (95–104°F).,Cooling and refrigeration
+What are the common types of dryers used to reduce moisture content in compressed air systems?,"Refrigerant dryers, adsorption dryers, heat-of-compression dryers, and membrane dryers.",Cooling and refrigeration
+What is the typical pressure in a compressed air pipeline after cooling in an aftercooler before moisture removal?,"The pressure generally decreases due to heat exchange with the surroundings, which can lead to condensation.",Cooling and refrigeration
+What is the minimum air-cooling power ($A C P$) required per unit area at a mine site?,At least 300 W/m².,Cooling and refrigeration
+What are the typical temperature limits for chilled service water produced by plate-and-frame evaporators and shell-and-tube heat exchangers?,"Plate-and-frame evaporators typically produce chilled water at approximately **1°C**, whereas shell-and-tube heat exchangers are limited to about **3.3°C** due to the risk of tube rupturing.",Cooling and refrigeration
+What are the advantages of bulk cool intake air systems on the surface in mines located in warm climates?,"Surface bulk cooling systems provide conditions comparable to winter or better year-round, are more cost-effective and easier to maintain than underground systems, and are not constrained by underground heat rejection capacity or affected by underground power outages.",Cooling and refrigeration
+What is the typical temperature lift provided by mine refrigeration machines used for bulk cooling underground?,The typical temperature lift is approximately **6°C to 8°C** (equivalent to **11°F to 14°F**).,Cooling and refrigeration
+What are the benefits of underground bulk cooling systems compared to surface cooling systems?,"Underground bulk cooling systems offer higher positional efficiency, increased utilization, and improved heat rejection to exhaust air via underground cooling towers, with the refrigerant being non-toxic.",Cooling and refrigeration
+What is the typical capacity range for district cooling refrigeration machines used in mines?,The capacity generally ranges from **350 kW to 1250 kW**.,Cooling and refrigeration
+What are common issues associated with district cooling systems in mines?,Fouling of coils on the air side and condenser tubes on the water side.,Cooling and refrigeration
+What is the primary function of installing chillers or district cooling systems in mining operations?,"To chill water within a closed-loop system that cools work areas via coils or spray chambers, thereby removing heat efficiently and maintaining safe working conditions.",Cooling and refrigeration
+How does thermal storage in cold-climate mines operate during winter and summer?,"During winter, intake air is heated by passing through rock or water spray systems; during summer, air is cooled by contact with rock rubble or melting ice, utilizing latent heat exchange to regulate temperature.",Cooling and refrigeration
+What maintenance procedures are recommended for cooling coils in underground mines?,"Cooling coils should be installed upstream of blasting operations, cleaned with high-pressure water spray every other day, and designed with fin spacing no tighter than one fin per 4.2 mm to minimize fouling and ensure efficient heat transfer.",Cooling and refrigeration
+What are the methods for cleaning condenser tubes in mine refrigeration systems using sump water?,"Condenser tubes can be cleaned automatically using reversing brushes and flow diverters, or manually by shutting down the system and performing periodic cleaning.",Cooling and refrigeration

@@ -1,0 +1,267 @@
+﻿Question,Answer,Label
+What causes airblasts during pillar recovery in underground coal mines?,"Airblasts are caused by sudden, large caving events in the mined-out area, often associated with pillar collapse or high recovery, which can result in the release of methane and coal dust mixtures igniting.",Blasting
+What are the overall chemical reactions involved when using hydrated lime as a sorbent for sulfur removal?,"1. Hydrated lime decomposes upon heating:  
+$$ Ca(OH)_2 (s) \xrightarrow{\text{heat}} CaO (s) + H_2O (g) $$  
+2. Calcium oxide reacts with sulfur dioxide and oxygen:  
+$$ CaO (s) + SO_2 (g) + \frac{1}{2} O_2 (g) \rightarrow CaSO_4 (s) $$  
+3. Calcium oxide reacts with sulfur trioxide:  
+$$ CaO (s) + SO_3 (g) \rightarrow CaSO_4 (s) $$",Blasting
+What is Gaudin's formula for the probability of a particle passing through a screen on a single attempt?,"Gaudin's formula is expressed as:  
+$$
+p = \frac{(a - d)^2}{(a + b)^2}
+$$  
+where:  
+- $a$ = aperture size,  
+- $b$ = mesh thickness,  
+- $d$ = particle size.",Blasting
+How do inclination angle and collision effects influence the probability of particle passage through a screen?,"The combined probability of particle passage, accounting for inclination and collision effects, is given by:  
+$$
+p = \frac{ \left[ (a + k b - d) \times \left( (a + b) \cos \alpha - (1 - k) b - d \right) \right] }{ (a + b)^2 \cos \alpha }
+$$  
+where:  
+- $\alpha$ = inclination angle of the screen mesh from horizontal,  
+- $k$ = proportionality constant representing collision effects.",Blasting
+What is the typical temperature used in low temperature carbonisation of coal?,Approximately 650°C,Blasting
+"How are blast holes drilled in shaft sinking, and what are their typical dimensions?",Blast holes are drilled using land-held jack hammer drills operated by compressed air at approximately 6 kgf/cm². Typical holes have a diameter of 38 mm and a depth ranging from 1.2 to 1.5 meters. The number of holes per ring is generally three times the ring diameter in meters.,Blasting
+"What types of explosives are used in shaft sinking, and how are the shot-holes prepared for blasting?","Gelatinous high explosives such as Ajax G are used. The shot-holes are connected in series before detonation, and low tension detonators are employed to initiate the blast.",Blasting
+What manual techniques are employed for drilling blast holes in hard rock formations?,Techniques include using hexagonal steel rods with chisel ends or compressed air hammer drills (jackhammers).,Blasting
+What are the typical depths achieved when drilling blast holes manually and with compressed air in hard rock quarrying?,Manual drilling typically reaches depths of approximately 1.2 to 1.5 meters; compressed air drilling achieves similar depths of about 1.2 to 1.5 meters.,Blasting
+How many blast holes can be drilled by a worker in a standard shift using manual methods?,"A worker can drill approximately 5 to 8 holes, each with a depth of 1.2 to 1.5 meters.",Blasting
+What are the common blast hole spacing and depth parameters used in coal blasting operations?,"Typical spacing ranges from 1.5 meters to 2.2 meters, with hole depths between 1.2 meters and 2 meters.",Blasting
+What is the approximate amount of coal that can be blasted per kilogram of high explosive such as gelatine?,Approximately 10 to 12 tonnes of coal can be blasted per kilogram of high explosive.,Blasting
+How does exceeding 8% excess diesel oil influence the sensitivity of ANFO explosives?,It reduces the sensitivity of ANFO to initiation.,Blasting
+"Given that ANFO cannot be directly initiated by a No.6 detonator, what priming method is recommended for initiation?",It should be primed with a small quantity of O.C.G. or a booster.,Blasting
+What hole diameters are generally considered economical for the use of ANFO explosives?,Holes with diameters of 62 mm and above.,Blasting
+How does increasing the blast-hole diameter beyond 300 mm impact the sensitivity of ANFO explosives?,It decreases the sensitivity to initiation.,Blasting
+"What is the effect of water content exceeding 4% on the velocity of detonation of ANFO, and what happens at 9% or higher water content?","The velocity of detonation decreases sharply, and at 9% or more water content, ANFO cannot be detonated.",Blasting
+Why is uniform mixing of ammonium nitrate and fuel oil essential in ANFO explosives?,"To prevent separation of ammonium nitrate from fuel oil, which would lead to inferior explosive performance.",Blasting
+Can ANFO explosives be initiated directly by a No.6 detonator? Why or why not?,"No, ANFO cannot be initiated directly by a No.6 detonator; it requires priming with a booster or a small quantity of explosive to ensure reliable detonation.",Blasting
+What is a Nonel detonation system and how does it operate?,"The Nonel detonation system employs plastic tubes internally coated with reactive substances that transmit shock waves at approximately 2000 m/sec. It functions as a signal transmission medium without producing a blasting effect and is resistant to static electricity, stray currents, flame, friction, and impact.",Blasting
+What are the advantages of the Nonel system in blasting operations?,"The Nonel system offers high resistance to static electricity, stray currents, radiation, flame, friction, and impact. It is immune to current leakage, which eliminates the need for complex electrical testing procedures.",Blasting
+Describe the Raydet non-electric initiating device and its delay features.,The Raydet device consists of a plastic tube with a small amount of explosive on its inner surface. It provides adjustable delay intervals ranging from 0 (instantaneous) to 15 (625 ms). It can be initiated by a detonator or detonating cord.,Blasting
+What precautions should be taken when using Raydet tubes?,"Do not cut the factory-sealed end of the Raydet tube, and do not connect two Raydet tubes together.",Blasting
+What is a detonating relay and how is it used in open-cast blasting?,"A detonating relay is an assembly comprising two delay detonators connected with neoprene tubing. It provides adjustable delay intervals typically between 15 and 45 milliseconds by crimping the tubing between cut ends of detonating fuse, enabling the creation of specific delay sequences.",Blasting
+What are the delay periods available for detonating relays in open-cast blasting?,The delay intervals range from 15 milliseconds to 45 milliseconds.,Blasting
+What is the purpose of a cord relay in blasting operations?,"A cord relay is a delay detonating relay with a diameter of 11.5 mm and length of 152 mm, available with delay periods of 15 ms and 25 ms, used to introduce precise delays in detonation sequences.",Blasting
+"What is a misfire in coal mining blasting, and what are its common causes?","A misfire occurs when a detonator fails to explode or fails to initiate the main explosive charge. Common causes include defective exploders, poor-quality explosives, broken detonator leads, short circuits, wet fuses, improper fuse timing, or fuses being drawn out during stemming.",Blasting
+Describe the blasting technique used for seam extraction at GDK-10 Incline.,"The technique involves drilling holes through the entire seam thickness using jumbo drills in a fan cut pattern, followed by blasting with specialized explosives to fragment the coal, which is then loaded using remote-controlled Load-Haul-Dump (LHD) machines.",Blasting
+"What is the explosive charge per shot in the Blasting Gallery method, and what factors led to its increase?","The explosive charge per shot was increased from 2 kg to 3 kg to enhance coal fragmentation, following evaluations by regulatory authorities and project stakeholders.",Blasting
+What is the primary focus of the section on blasting in mining operations?,Explosives and rock blasting techniques used in mining operations.,Blasting
+What topics are covered in the 'Blasters' Handbook' regarding explosive blasting in mining?,"It provides guidelines, procedures, and safety practices for explosive blasting operations in mining.",Blasting
+"When was dynamite invented, and what impact did it have on mining operations?","Dynamite was invented in 1867, and it significantly improved rock breakage efficiency, thereby enhancing overall mining productivity.",Blasting
+What was the most significant technological advancement in mining during the 19th century?,The invention of dynamite in 1867.,Blasting
+What are the two primary mechanisms of rock breakage in mining operations?,Rock breakage occurs either through thermal stresses—such as fire building and water quenching—or via the use of explosives to induce fracture and fragmentation.,Blasting
+What is the main benefit of mechanized rock breakage methods compared to traditional techniques?,Mechanized rock breakage and haulage without explosives offer more continuous operation and can be more cost-effective when conditions are suitable.,Blasting
+What are the two main types of rock breakage operations in conventional mining?,"The two types are rock penetration—such as drilling, boring, and channeling—to create boreholes or mine openings, and rock fragmentation—to break the rock into sizes suitable for handling and processing.",Blasting
+How does the application of energy differ between rock penetration and rock fragmentation?,"Rock penetration involves the rapid application of energy to create holes or openings, whereas rock fragmentation involves applying energy—often chemical or mechanical—to break the rock into manageable pieces.",Blasting
+What does the relationship \( W \propto \mathcal{E} \) signify in the context of rock breakage?,It signifies that the weight of the broken rock is proportional to the energy input used in the breakage process.,Blasting
+What are the key blasting properties of explosives relevant to coal mining?,"The key blasting properties include:  
+- Velocity of detonation  
+- Detonation pressure  
+- Borehole (explosion) pressure  
+- Density  
+- Energy output or strength  
+- Cap sensitivity  
+- Gap sensitivity  
+- Water resistance  
+- Fume class",Blasting
+What is the typical velocity of detonation for commercial explosives used in coal mining?,"The typical velocity of detonation ranges from approximately 8,000 to 26,000 feet per second (about 2,450 to 7,925 meters per second).",Blasting
+"How is detonation pressure ($P_d$) in explosives measured, and what is its significance?",Detonation pressure ($P_d$) is measured in kilobars and represents the pressure exerted by the detonation wave as it propagates through the explosive. High detonation pressures are essential in boosters to reliably initiate blasting agents.,Blasting
+What does borehole (explosion) pressure ($P_e$) indicate about an explosive's performance?,"Borehole (explosion) pressure ($P_e$) reflects the gas pressure generated during detonation, typically ranging from 10 to 60 kilobars, and indicates the explosive's capacity to displace rock effectively.",Blasting
+What is the significance of explosive density in blasting operations?,"Explosive density, expressed as specific weight, is positively correlated with explosive strength and influences the performance of granular explosives in blasting applications.",Blasting
+"How is explosive strength characterized, and what are the common measures used?","Explosive strength is characterized by relative weight strength (RWS) and relative bulk strength (RBS), which compare the energy content of an explosive to that of standard ANFO by weight and volume, respectively.",Blasting
+What does cap sensitivity indicate in explosive materials?,Cap sensitivity indicates the ease with which an explosive can be initiated by a shockwave from a detonator; explosives with low sensitivity are safer to handle.,Blasting
+"What is gap sensitivity in explosives, and why is it significant?",Gap sensitivity refers to the ability of an explosive charge to detonate another explosive across an air gap; controlling gap sensitivity is essential to prevent unintended detonation in industrial explosive applications.,Blasting
+How does water resistance influence explosive performance in mining operations?,Water resistance reflects an explosive's ability to maintain sensitivity and effectiveness when exposed to water; it is minimal in ammonium nitrate-fuel oil (ANFO) and higher in high explosives such as dynamite.,Blasting
+What is the primary purpose of analyzing the oxygen balance of explosives in coal mining?,To determine whether the explosive mixture has sufficient oxygen for complete combustion and optimal detonation performance.,Blasting
+Which physical-chemical properties are used to determine the oxygen balance of explosives?,Properties such as oxygen content and chemical composition data are used to assess oxygen balance.,Blasting
+How is the oxygen balance (OB) of an explosive mixture calculated?,"$$
+\text{OB} = (\text{oxygen content in oxidizers}) - (\text{oxygen required for fuel combustion}),
+$$  
+expressed in grams per atom per kilogram, for example:  
+$$
+\text{OB} = 35.238 - 2 \times 8.507 - 0.5 \times 39.668 - 0.200 - 0.5 \times 1.176 = -2.398\, \text{g-atom/kg}.
+$$",Blasting
+What does a negative oxygen balance indicate about an explosive mixture?,"It indicates that the explosive is slightly fuel-rich and oxygen-deficient, meaning it lacks sufficient oxygen for complete combustion.",Blasting
+What composition change is recommended to improve the oxygen balance of a fuel-rich explosive mixture?,Reduce the fuel content (such as nitroglycerin or TNT) or increase the oxidant content (such as ammonium nitrate).,Blasting
+What blasting agents are commonly used in stripping operations for dimension stone deposits?,"Ammonium Nitrate Fuel Oil (ANFO) is commonly used; alternatively, ripif soil or very weak rock may be loosened with other explosives.",Blasting
+What is cast blasting (explosives casting) in open cast mining?,"Cast blasting uses explosive energy to move overburden into designated spoil areas, which can reduce stripping costs by approximately 40-60%.",Blasting
+"What is the purpose of subdrilling in borehole blasting, and how is the subdrilling length typically determined?",Subdrilling extends the borehole below the intended floor level to ensure complete breakage of the coal or rock; the subdrilling length is commonly set to approximately 0.2 to 0.5 times the burden (the spacing between boreholes).,Blasting
+"What are the typical numbers of holes in a blast pattern, and what are common hole pattern shapes?","The blast pattern generally consists of multiple holes, commonly two, three, or more; typical pattern shapes include square, rectangular, or triangular configurations.",Blasting
+What types of explosives are used in borehole blasting within coal mining operations?,"Common explosives include ANFO (either in bulk or packaged form), AN slurry, and gel explosives.",Blasting
+"How is explosive loading carried out in borehole blasting, and what methods are employed to distribute explosive energy effectively?",Explosive loading is performed either mechanically (using bulk explosives) or manually (using packaged explosives); explosives are confined within the borehole using stemming materials or drill cuttings; loading may involve layered deck loading with inert material placed between layers to control energy release.,Blasting
+"Describe the detonation process in borehole blasting, including the role of detonating cord and delay timing.","Detonation involves a double line of detonating cord that initiates primers in each borehole; the cord is detonated electrically; millisecond delays between holes and rows are used to enhance fragmentation, reduce blast noise, and minimize seismic vibrations.",Blasting
+What secondary breakage methods are employed for boulders after primary blasting in coal mining?,"Secondary breakage methods include mudcapping, blockholing, dropbaling, and hydraulic impact hammer application.",Blasting
+"What are the two primary factors considered in the design of blasting patterns in surface mining, and what do they represent?","The drilling factor, which is the length of hole drilled per unit volume of material blasted, and the powder factor, which is the weight of explosives used per ton (or tonne) of material blasted.",Blasting
+"What is the typical range of the drilling factor in surface mining operations, and what units are used?",The drilling factor typically ranges from 0.02 to 0.13 meters per tonne (or approximately 6.7 to 13.4 millimeters per tonne).,Blasting
+"What is the typical range of the powder factor in surface mining, and what units are used?",The powder factor generally varies from 0.03 to 0.5 kilograms per tonne (or approximately 0.05 to 0.5 pounds per ton).,Blasting
+What are common methods of blasting in sublevel stoping?,"Blasting methods typically involve the use of ANFO, emulsions, or gels; charging is performed with pneumatic loaders, pumping systems, or cartridges; and initiation is achieved through electrical detonators, detonating cord, or non-electric systems.",Blasting
+What are the typical secondary blasting methods in sublevel stoping?,"Secondary blasting methods include drill and blast techniques, mud capping, and impact hammer blasting.",Blasting
+What are the primary mechanisms responsible for rock breakage during underground blasting according to rock failure theory?,The primary mechanisms are the impact of the shock wave and the expansion of the gas bubble generated by the explosive detonation.,Blasting
+How do the mechanisms of rock fragmentation differ between high-power and low-power explosives?,"High-power explosives (e.g., TNT, nitroglycerin, dynamite) primarily fragment rock through shock wave propagation, whereas low-power explosives (e.g., ANFO, permissibles) mainly cause fragmentation via gas expansion.",Blasting
+What is the sequence of wave effects in rock during blasting after detonation?,"Initially, a longitudinal stress wave propagates as a compression wave, which reflects back as a tension wave; subsequently, gas expansion induces displacement and further fracturing of the rock.",Blasting
+"According to the cubical law of blasting, what is the shape of the crater and how is its size related to the explosive charge?","The crater is modeled as a cone with radius and height approximately equal to the burden \(d\), and the weight of the explosive \(W\) is proportional to \(d^3\).",Blasting
+What is the modern empirical relationship between explosive weight \(W\) and burden \(d\)?,"The explosive weight \(W\) is proportional to the burden \(d\) raised to the power \(n\), where \(n\) varies from approximately 1.5 in elastic rock to about 3.4 in plastic rock.",Blasting
+How is the explosive weight \(W\) related to the crater depth \(d_c\) in experimental determination?,"The relationship is established by detonating a series of blasts with increasing explosive weight \(W\) until a full crater forms; at that point, the crater depth \(d_c\) equals the maximum depth \(d\).",Blasting
+What is the typical value of the exponent \(n\) in the relationship \(W \propto d^n\) for full crater formation in Idaho Springs gneiss?,The exponent \(n\) is approximately 1.85.,Blasting
+What are the sequential steps involved in spray combustion of fuel oil?,"1. Atomization  
+2. Evaporation of the sprayed fuel  
+3. Mixing of the evaporated fuel with air  
+4. Combustion of the spray",Blasting
+Describe the process of atomization in fuel oil combustion for coal mining boilers.,"Atomization increases the surface area per unit mass of the fuel, promoting ignition and complete combustion. It is achieved mechanically or by using steam or air, often employing high-pressure steam or air to break the oil into fine droplets.",Blasting
+What is the typical operating pressure range for pressure atomizers used in large coal mining boilers?,6 to 20 bar.,Blasting
+How does a rotary cup atomizer operate in the combustion process of coal mining boiler fuel?,"Fuel flows through a hollow shaft into a rapidly rotating cup; centrifugal force atomizes the fuel at the cup's edge; primary air is introduced around the cup to assist atomization, creating a swirl opposite to the cup's rotation.",Blasting
+What safety innovations in rock breakage were introduced in the 19th century?,The safety fuse by William Bickford (1831) and dynamite by Alfred Nobel (1867).,Blasting
+What is the price per kilogram of emulsion explosives?,The price is $3.11 per kilogram.,Blasting
+What engineering relationships are used to determine subdrilling and stemming requirements for a bench height of 15 meters?,"The maximum blasting burden is calculated using the relationship  
+$$\text{Maximum burden} = 1.36 \times (\text{charge concentration})^{0.5} \times R_1,$$  
+where the charge concentration is approximately 14.5 kg/m and the correction factor $R_1$ is approximately 0.95. The subdrilling is then determined as  
+$$\text{Subdrilling} = 0.3 \times \text{maximum burden}.$$",Blasting
+How is the maximum blasting burden calculated given the charge concentration and correction factor?,"The maximum burden is calculated as  
+$$\text{Maximum burden} = 1.36 \times (14.5)^{0.5} \times 0.95 \approx 4.92\, \text{meters}.$$",Blasting
+What is the subdrilling depth based on the maximum burden?,"The subdrilling depth is approximately  
+$$\text{Subdrilling} = 0.3 \times 4.92\, \text{meters} \approx 1.48\, \text{meters}.$$",Blasting
+How is the error in drilling estimated based on blasthole diameter and other parameters?,"The drilling error is estimated as  
+$$\text{Error} = \frac{152\, \text{mm}}{1000} + 0.03 \times (\text{bench height} + \text{subdrilling}) \approx 0.65\, \text{meters}.$$",Blasting
+How is the adjusted burden calculated after accounting for drilling error?,"The adjusted burden is calculated as  
+$$\text{Adjusted burden} = \text{maximum burden} \times (1 - \text{drilling error fraction}) \approx 4.92\, \text{meters} \times (1 - 0.65) \approx 4.27\, \text{meters}.$$",Blasting
+What are the primary responsibilities of a blaster or blaster’s helper during safe blasting operations?,"Loading explosives, supervising shot guarding, conducting postblast examinations, and ensuring adherence to safety procedures under supervision.",Blasting
+What materials are required to train a blaster’s helper in safe blasting practices?,"Company policies, operational procedures, location-specific regulations, safety data sheets, loading poles, blasting equipment, and hazardous materials information sheets.",Blasting
+What key points should an instructor demonstrate when training a blaster’s helper?,"Proper use of equipment, preloading procedures, borehole inspection, emergency response protocols, safe loading and handling techniques, hookup and initiation procedures, shot-guarding practices, warning signals, postblast examinations, and relevant regulations and hazards.",Blasting
+How is student performance assessed during blasting training?,"Through correct responses to questions and successful demonstration of safe handling, equipment operation, warning signals, emergency procedures, and other relevant tasks, evaluated over three error-free cycles.",Blasting
+What safety considerations are included in explosives handling training?,"Training covers safe work practices when handling explosives, including procedures for personnel not directly involved in blasting and detailed, task-specific instructions for blasting operations.",Blasting
+How does flyrock serve as an indicator of confinement adequacy in blast design?,"Elevated levels of flyrock indicate insufficient confinement, whereas excessive ground vibrations suggest overly restrictive confinement in the blast design.",Blasting
+What is the typical range of powder factors for different blasting types?,"The specific values of powder factors vary depending on the blasting method and application; however, general ranges are documented in technical references. Precise numerical ranges are not provided here.",Blasting
+How does the amount of explosive used influence the resulting fragmentation size?,"Using less explosive generally produces coarser rock and requires a larger drill pattern, whereas increasing the explosive amount results in finer fragmentation and a more compact drill pattern.",Blasting
+How is the powder factor defined in blasting operations?,The powder factor is defined as the amount of explosive used per unit volume or weight of rock blasted.,Blasting
+What is the primary purpose of filling voids during blasting operations?,Filling voids serves to prevent excessive concentration of explosive energy and to reduce flyrock risk by decking through weak zones such as mud seams within the rock column.,Blasting
+How is the delay between decks typically used when blasting near residential structures?,"A delay of about **25 milliseconds** is employed between decks to produce two smaller detonations (""thumps"") instead of one large explosion, thereby decreasing the explosive load and limiting the energy released.",Blasting
+What is the purpose of using air decks in blasting?,"Air decks are used to reduce the explosive load by creating an air void above or below the explosive charge, which helps in minimizing oversize and blocky ground formation.",Blasting
+How is the weight of explosive per hole calculated?,"The explosive weight per hole is calculated using the formula:  
+$$W = PC \times C_\rho$$  
+where:  
+- $W$ = weight of explosive,  
+- $PC$ = powder column height,  
+- $C_\rho$ = column density.",Blasting
+"What parameters influence the calculation of the column density, $C_\rho$?","The explosive diameter, $D_e$, and the explosive density, $\rho$, influence the calculation of $C_\rho$, which is given by:  
+$$C_\rho = \frac{D_e^2 \times \rho}{1275\, \text{kg/m}^3}$$",Blasting
+What is the minimum row-to-row delay recommended for achieving good fragmentation?,A minimum delay of at least 3 milliseconds per meter of burden is recommended to ensure effective fragmentation.,Blasting
+How does increasing the delay between blast holes beyond the optimal value affect fragmentation?,"Increasing the delay beyond the optimal reduces fragmentation efficiency, resulting in less effective breakage and higher surplus energy consumption during throw.",Blasting
+What are the consequences of insufficient delay between blast holes?,"Insufficient delay causes excessive throw, wall damage, poor fragmentation, and may lead to splitting of the rock between neighboring holes.",Blasting
+What is the typical ratio of spacing to burden used in blasting operations?,The typical spacing-to-burden ratio ranges from 1.15:1 to 1.4:1.,Blasting
+Why are delays incorporated into blast design?,"Delays are used to ensure proper fragmentation, control the throw distance, and reduce back break by sequencing the detonation timing appropriately.",Blasting
+How is flyrock defined in blasting operations?,Flyrock is any rock ejected from a blast that travels beyond the intended blast area or in an unintended direction.,Blasting
+"What is the maximum permissible distance for flying rocks relative to a structure, according to relevant regulations?",Flying rocks shall not fall beyond one-half of the distance between the blast site and the structure.,Blasting
+What are the main causes of flyrock generation during blasting?,"The primary causes include insufficient burden at certain blast points, inadequate stemming, poor drilling quality, face irregularities, and high charge density resulting from loading through voids.",Blasting
+Why should drilling holes adjacent to muckpiles be avoided in flyrock control?,"Drilling holes adjacent to muckpiles should be avoided because it reduces face hole burden control, increasing the risk of faceburst and long-range flyrock incidents.",Blasting
+How do mud seams or clay seams contribute to flyrock incidents?,"Mud seams or clay seams can contribute to flyrock incidents when explosives are loaded through them, as their presence can lead to insufficient burden design and easier identification during drilling, increasing the likelihood of unintended flyrock.",Blasting
+What is the importance of accurate drilling and recording of drill logs in preventing flyrock?,"Accurate drilling and detailed recording of drill logs are essential for identifying voids and geological seams, which helps in designing blasts that minimize flyrock risk caused by poor blast design or miscommunication.",Blasting
+What modern tools can be used to ensure consistent burden in blasting to prevent flyrock?,"Modern tools such as face and hole profilers and drill automation systems can be employed to achieve consistent and appropriate burden, thereby reducing flyrock hazards.",Blasting
+What are common causes of overbreak in surface and underground blasting operations?,"Common causes of overbreak include:  
+- Excessive powder charge in the last row of holes  
+- Firing choked or buffered blasts, or blasts that are overconfined near walls  
+- Insufficient delay timing between blasts  
+- Overloaded holes placed too close to the perimeter  
+- Excessive blast energy leading to instability and uncontrolled breakage",Blasting
+What techniques are employed in perimeter blasting to control overbreak in surface mining operations?,"Techniques such as presplit blasting, line drilling, buffer blasting, and smooth walling are used, which involve closely spaced holes with lighter explosive loads than the main blast to minimize overbreak.",Blasting
+"What are the typical effects of blasting related to ground vibration and air blast, and how are these effects regulated?","Ground vibration and air blast are common effects that are difficult to eliminate entirely; regulations set permissible levels at nearby structures, often based on standards similar to those established by the Office of Surface Mining.",Blasting
+Why is decking used in blasting when scaled-distance limitations restrict explosive loading per hole?,"Decking involves loading each hole with multiple powder columns separated by inert stemming and firing them on separate delays, allowing compliance with explosive weight restrictions while achieving the desired blast effects.",Blasting
+What are common causes of excessive air blast and flyrock related to stemming and explosive loading practices?,"Excessive air blast and flyrock can result from improper stemming, insufficient burden, the use of detonating cord on the surface, and gas venting from the blast face.",Blasting
+How does improper timing influence blast effects such as flyrock and ground vibration?,"Excessive delay can leave holes underburdened, leading to flyrock and high air blast; insufficient delay can overburden holes, increasing ground vibration; improper timing impacts relief and fragmentation quality.",Blasting
+What is the main purpose of controlled blasting techniques in open-pit coal mining?,To control overbreak and produce a stable final excavation wall by minimizing damage to the final pit walls from production blasts.,Blasting
+How does modified production blasting reduce overbreak in coal mining?,"By decreasing the energy imparted near the wall, typically through reducing the charge weight in the row closest to the slope by approximately 30% to 60%, and by adjusting other blast design parameters such as burden, spacing, subdrilling, and delay intervals.",Blasting
+What is a key disadvantage of modified production blasting in controlling overbreak?,"The wall rock remains vulnerable to crack dilation, gas penetration, and block heaving, as it is not fully protected from these phenomena.",Blasting
+Describe the process and purpose of presplit blasting in coal mining.,"Presplit blasting involves firing lightly loaded, closely spaced drill holes prior to the main production blast to create a fracture plane. This plane prevents radial cracking from the production blast from crossing, thereby controlling overbreak and ensuring a stable wall.",Blasting
+What is a secondary benefit of presplit blasting beyond controlling overbreak?,It can produce a fracture plane that is visually appealing.,Blasting
+What are the primary objectives of trim (cushion) blasting in coal mining operations?,"To clean up the final wall after the main production blast, enhance stability by reducing overbreak, and achieve an aesthetically pleasing final wall surface.",Blasting
+In what way does trim blasting enhance the long-term stability of highwalls?,"By removing loose material generated by initial production blasting, it decreases the likelihood of future slope failures and reduces associated stripping costs.",Blasting
+"What is line drilling in controlled blasting, and how does it operate?","Line drilling consists of a single row of unloaded, closely spaced drill holes along the perimeter of an excavation. During a nearby production blast, shock waves induce stress concentration around these unloaded holes, causing crack propagation between them if the induced stress exceeds the rock's strength.",Blasting
+Why is line drilling considered a costly perimeter control method?,"Because it involves drilling a large number of closely spaced, unloaded holes along the excavation perimeter, increasing drilling costs.",Blasting
+Why are wet drilling and blasting operations more complex than dry conditions?,"Because water increases operational costs, reduces productivity, causes drill holes to collapse or become plugged, and necessitates the use of more expensive blasting agents or additional measures such as redrilling.",Blasting
+How does the presence of water influence the selection of explosives for blasthole blasting?,"Water-resistant emulsions must be used since standard ammonium nitrate/fuel oil (ANFO) will not detonate or may misfire when wet; however, emulsions are nearly twice as costly as dry ANFO.",Blasting
+What is the purpose of employing hydraulic-driven pumps and impermeable sleeves during wet drilling conditions?,"To pump water out of blastholes, reducing emulsion costs, and to enable the use of less expensive explosives like ammonium nitrate/fuel oil (ANFO) instead of emulsions.",Blasting
+What is presplit blasting and its purpose in pushback operations?,"Presplit blasting is a controlled blasting technique applied at the final reach of a pushback to create a smooth, stable face, thereby improving face stability and controlling face angle and back break.",Blasting
+What is the primary purpose of blast design in open-pit mining?,"To determine the optimal drill-hole diameter, depth, inclination, type of explosives, and detonation timing to achieve effective fragmentation and maximize production efficiency.",Blasting
+How is the drill-hole diameter ($D$) estimated based on bench height ($H$)?,"The drill-hole diameter is estimated using the formula:  
+$$ D = \frac{H}{120} $$  
+where $H$ is the bench height in meters and $D$ is the diameter in millimeters.",Blasting
+What is the typical range for blasthole diameter in open-pit mining operations?,The blasthole diameter typically ranges from approximately 83 mm to 350 mm.,Blasting
+What is the relationship between burden ($B$) and hole diameter ($D$)?,"Burden is related to hole diameter by the equation:  
+$$ B = K \times D $$  
+where $K$ is a constant that depends on rock properties and explosive characteristics.",Blasting
+How is the spacing ($S$) related to the burden ($B$)?,The spacing is related to the burden by the formula: $$S = 1.15 \times B$$.,Blasting
+What factors influence the constant $K$ in burden calculation?,"The constant $K$ is influenced by the strength and density of the explosive, as well as the rock's blastability.",Blasting
+What is the typical range for the burden ($B$) in different scale operations?,The burden typically ranges from approximately 3 meters in small-scale operations to about 10 meters in very large-scale operations.,Blasting
+What considerations are important when selecting a blasting pattern in open-pit mining?,"Key considerations include the pattern type (such as square, elongated, or staggered), the burden-to-spacing ratio, face conditions, and geological features.",Blasting
+What is the impact of using a square pattern ($S \sim B$) in blast design?,Using a square pattern simplifies layout but can lead to poor charge distribution.,Blasting
+Why are elongated blast patterns ($S > B$) preferred in certain blasting operations?,"Elongated patterns improve fragmentation of hard rock, reduce back break, and enhance the distribution of blasting energy.",Blasting
+What is the primary purpose of stemming in blasting operations?,"To confine explosive energy within the blast hole, thereby increasing efficiency and reducing air overpressure.",Blasting
+What materials are commonly used for stemming in blast holes?,"Drill cuttings or angular materials are typically used, with angular materials preferred for better confinement.",Blasting
+What is the typical stemming depth relative to the blast hole diameter ($B$)?,"The stemming depth generally ranges from approximately 0.7 to 1 times the burden, often between 2 and 7 meters.",Blasting
+What factors influence the choice of delay intervals in blast design?,"Factors include the availability of free faces, safety considerations, geological conditions, prevention of surface cutoffs, vibration control, and desired fragmentation.",Blasting
+What is the recommended delay interval per meter of effective burden?,The recommended delay interval is between 3 to 6 milliseconds per meter.,Blasting
+What are the primary considerations in designing an optimal blast pattern for fragmentation in coal mining?,"Key considerations include implementing a closely spaced drilling pattern with a lower burden, using smaller-diameter blastholes, and employing more precise timing. The specific blast design should be tailored to site-specific parameters.",Blasting
+How have recent technological advancements improved blast fragmentation in coal mining?,"Advances such as high-precision GPS, accurate drill guidance, drill monitoring systems, electronic detonators, and imaging software for fragmentation analysis have enabled consistent production of optimal fragmentation.",Blasting
+"What is the most commonly used explosive in surface blasting for coal mining, and what are some alternative explosive types?",Ammonium nitrate-fuel oil (ANFO) is the most common and cost-effective explosive used. Alternatives include emulsions and slurry explosives.,Blasting
+How is explosive charge distribution optimized within a blast hole to achieve desired fragmentation in coal mining?,Optimal fragmentation is achieved when the explosive is distributed so that the lower third of the hole contains approximately 50% of the total explosive charge.,Blasting
+What are common surface detonation systems employed in coal mining blasting operations?,"Common systems include shock tube, detonating cord, and trunkline or downhole initiation systems. Electronic detonators are increasingly used due to their precise delay control.",Blasting
+What safety and preparatory measures should be taken before charging a blasthole in coal mining?,"Inspect for water presence (stagnant or influx), check for unexpected voids, verify drilling pattern, hole depth, and inclination. Dewater if water is detected, insert polyethylene liners, or use water-resistant explosives as needed.",Blasting
+What secondary blasting techniques are used to break oversize boulders in coal mining?,"Mudcapping and blockholing are common methods. Mudcapping involves covering the explosive with mud on the boulder surface, while blockholing involves drilling and charging a hole within the boulder to facilitate breakage.",Blasting
+What are the disadvantages of secondary blasting methods such as mudcapping and blockholing?,"These methods are costly and can generate excessive air overpressure and flyrock. Additionally, blockholing requires visual access to all sides of the boulder to prevent misfires.",Blasting
+In what way do blast spacing and burden influence the separation of ore and barren rock?,"Decreasing spacing and burden enhances fragmentation in ore zones, while increasing spacing and burden reduces fragmentation when breaking only barren rock, facilitating selective mining.",Blasting
+"During blasting in the extended key and elevated bench method, how is overburden material cast onto the pit floor?",Overburden is cast blast onto the pit floor using blastholes drilled at an angle of approximately 75°.,Blasting
+What are the main considerations in drilling and blasting at a quarry?,"Prioritize safety by preventing premature initiation and fly rock, minimize ground vibrations and air overpressure, achieve effective fragmentation, ensure operational efficiency, and optimize costs.",Blasting
+What type of equipment is used for creating blastholes in modern quarrying since the 1950s?,"Large-capacity drilling rigs mounted on tracks or wheels, self-propelled with onboard diesel engines and compressors, powered by compressed air.",Blasting
+What material is commonly used for drill bits in quarry drilling operations?,"Tungsten carbide, a wear-resistant material.",Blasting
+What are the two main methods of powering drill rigs for blasthole creation in different regions?,Hydraulically powered vibrating hammers and compressed-air-driven down-the-hole hammers.,Blasting
+What is the typical diameter range of blastholes in quarry blasting?,75 mm to 150 mm.,Blasting
+How is the blast pattern usually arranged in quarry blasting operations?,"Using one or more rows of holes parallel to the quarry face, typically 12 to 15 meters high.",Blasting
+What is the purpose of conducting a laser survey in blast design?,"To accurately determine the position of the quarry face bottom, ensuring that the burdens of the blast holes are within acceptable parameters for effective fragmentation and rock breakage.",Blasting
+"What is ANFO, and what are its main components?",ANFO is a widely used explosive mixture composed of approximately 95% prilled ammonium nitrate and 5% fuel oil (or diesel fuel).,Blasting
+What are the limitations of using ANFO as an explosive in quarry blasting?,"ANFO requires initiation by a detonator-sensitive explosive and is unsuitable for use in wet holes, as it dissolves in water, reducing its effectiveness.",Blasting
+What explosive materials replaced nitroglycerine-based explosives in quarry blasting after 1990?,"Packaged slurry explosives or bulk emulsion explosives, which are produced by mixing various ingredients—primarily ammonium nitrate—and pumped into blastholes from trucks.",Blasting
+What method was traditionally used to initiate explosives before the widespread adoption of electric delay detonators in the 1970s?,Detonating cord was used as the primary initiation method prior to the common use of electric delay detonators.,Blasting
+What are the advantages of using nonel (nonelectric shock tube) systems for quarry blast initiation?,"They offer reduced risk of premature initiation caused by radio signals, thunderstorms, or electrical interference; and are more cost-effective to manufacture.",Blasting
+Why has electronic initiation become more prevalent in quarry blasting operations?,"Because electronic initiation systems are reliable, provide nearly unlimited delay options for precise timing, and enhance safety during blasting.",Blasting
+"How does hydraulic mining of placers function, and what are its key operational principles?","Hydraulic mining operates by:
+- Using high-pressure streams of water from nozzles to excavate gravel banks  
+- Discharging water through converging nozzles to loosen earth and debris  
+- Transporting loosened material via water flow into sluice boxes for separation  
+- Discharging waste material into natural streams and watercourses downstream  
+- Historically, this method has been employed in regions such as California, Alaska, and Yukon, but its use is now limited due to environmental regulations",Blasting
+"Describe the hydraulic fracturing process used in coal seams, including the type of fluid and the fracture orientation under ideal conditions.","Hydraulic fracturing in coal seams involves injecting a fluid—such as water, nitrogen foam, or high-viscosity gel—along with fine sand particles (0.1–2 mm diameter) at high pressure to induce hydrofracturing of the coal. Under ideal in-situ stress conditions where the minimum principal stress $\sigma_h$ is less than the intermediate principal stress $\sigma_\nu$, which in turn is less than the maximum principal stress $\sigma_H$ (i.e., $\sigma_h < \sigma_\nu < \sigma_H$), the resulting fracture propagates vertically from the floor to the roof of the seam.",Blasting
+"What is cavitation fracturing, and in what coal seam conditions is it typically applied?","Cavitation fracturing involves pressurizing the borehole with water and repeatedly releasing pressure to induce cavitation in the coal, thereby increasing permeability. It is applied in deep, thick coal seams with high compressive strength.",Blasting
+What factors influence the drilling pattern during shaft sinking?,"The drilling pattern is influenced by the shaft section shape, rock strength, cleavage, dip of strata, water inflow, and the structure of the hole loading.",Blasting
+What are the essential steps involved in designing a drive blast for tunnel excavation?,"The design process involves determining the burden and spacing of cut holes to provide relief, planning blastholes (easers) for the main blast to be fired downward, sideways, and upward, and arranging perimeter and lifter holes to optimize fragmentation and control.",Blasting
+What is the typical blast pattern in shrinkage stoping?,"All drill holes within a single cut are loaded and blasted simultaneously, with initiation systems such as nonelectric, electric, or fuse systems.",Blasting
+What are the typical ring burden and toe spacing used in the blasting geometry for VCR-charged holes?,"The typical ring burden is 3 meters, and the toe spacing is 4.2 meters.",Blasting
+What is the diameter of blastholes used in the VCR blasting method?,The blastholes have a diameter of 150 mm.,Blasting
+What are the typical lengths of downholes and upholes in a VCR blasting operation?,"Downholes are typically 46 meters long, and upholes are 15 meters long.",Blasting
+What is the typical length-to-diameter (L/D) ratio of spherical charges used in VCR blasting?,The L/D ratio is typically 6:1.,Blasting
+What are the typical blasthole sizes used in vein mining?,50 to 75 mm diameter blastholes.,Blasting
+What are the effects of blasting on fragmentation within a sublevel caving ring?,"Blasting induces differential fragmentation both vertically and laterally within the ring, affecting the size distribution and looseness of the broken rock.",Blasting
+"What is preloading in the context of sublevel caving blasting, and how does it differ from precharging?","Preloading involves placing only the explosive in the hole without the detonator, which is added immediately before blasting. Precharging refers to fully loading and priming the production rings prior to detonation.",Blasting
+What are the primary considerations for controlling blast effects near critical rock masses or constructed facilities?,"1. Adjusting the amount of explosives detonated per volume of rock and the shot pattern to ensure effective fragmentation and relief.  
+2. Reducing the amount of explosives detonated at any given time and modifying the initiation sequence to minimize ground and airborne disturbances.",Blasting
+How should the initiation sequence be designed to effectively control blast disturbances?,"The initiation sequence should be configured to concentrate detonations spatially while spreading them temporally, achieving a balance between adequate fragmentation and disturbance mitigation.",Blasting
+Which scientific principles underpin blast-vibration monitoring aimed at reducing ground and structural responses?,Principles from earthquake engineering and nuclear blast protective design are applied in blast-vibration monitoring to mitigate ground and structural responses.,Blasting
+"What trend has been observed in regulatory limits on blast-induced vibrations, and what common misconception exists regarding these limits?","Regulatory limits on blast-induced vibrations have generally decreased over time, often based on halving previous study limits for safety margins. A common misconception is that these limits are derived directly from original research, whereas many are based on summaries of past work that were themselves divided, leading to overly conservative or misapplied thresholds.",Blasting
+Why is the frequency of vibration as important as peak particle velocity in blast effect analysis?,"Because the frequency influences the response of aboveground structures and, together with propagation velocity, governs the response of rock mass and embedded structures. Cracking occurs due to induced strains, with particle velocity serving as an index of strain.",Blasting
+What are the two categories of blast effects on surrounding earth materials and structures?,Permanent displacements and transient displacements.,Blasting
+How is degradation caused by blasting typically characterized?,"By cracking intensity, which varies with hole diameter and rock type.",Blasting
+At what distances has blast-induced cracking been observed for small-hole-diameter construction blasting?,Between approximately 1 and 2 meters (3.5 to 7 feet).,Blasting
+What is the maximum distance at which large-hole-diameter mining blasting has been observed to induce cracking?,Between approximately 10 and 20 meters (35 to 70 feet).,Blasting
+How can the maximum distances of blast-induced cracking be minimized?,By implementing careful blast design.,Blasting
+"What is fly rock in blasting operations, and what is its potential maximum travel distance?","Fly rock is a permanent displacement of rock expelled explosively from a blasthole, propelled up to distances of approximately 330 to 3,300 feet (100 to 1,000 meters).",Blasting
+What is the formula for computing the peak particle velocity (PV) at a given frequency in a pseudo-velocity response spectrum?,"PV = $2 \pi f \times \delta_{max}$, where $f$ is the frequency in Hz and $\delta_{max}$ is the maximum displacement in millimeters.",Blasting
+What is the maximum displacement ($\delta_{max}$) for a system with a 20-Hz natural frequency in millimeters and inches?,"$\delta_{max} = 0.5\, \text{mm}$ (0.02 inches).",Blasting
+How is the pseudo-velocity (PV) for a 20-Hz system calculated?,"PV$_{20}$ = $2 \pi \times 20 \times 0.5\, \text{mm} = 63.5\, \text{mm/s}$ (2.5 in./s).",Blasting
+How do the response spectra differ between an urban construction blast and a surface coal mine blast in the frequency range 5-20 Hz?,The response velocities for surface-mining motions are approximately 10 times greater than those for construction motions within the 5-20 Hz frequency range.,Blasting
+What are the typical peak particle velocities recorded during an urban construction blast?,"Peak particle velocities are approximately 0.15 in./s (3.8 mm/s) along the L axis, 0.16 in./s (4.1 mm/s) along the T axis, and 0.28 in./s (7.1 mm/s) along the V axis.",Blasting
+What was the total charge used in the urban construction blast?,The total charge was approximately 20 lb (9 kg) of dynamite.,Blasting
+What is the dominant frequency range of the urban construction blast?,The dominant frequency range is between 75 and 125 Hz.,Blasting
+"How many holes were used in the surface mine blast, and what were their depth and diameter?","The blast utilized 60 holes, each approximately 83 ft (25 m) deep and 15 in. (380 mm) in diameter.",Blasting
+What was the total charge weight used in the surface mine blast?,"27,700 lb (12,600 kg).",Blasting
+"What are the typical peak particle velocities recorded at a distance of 2,750 ft (825 m) from a surface mine blast?",Between 0.17 and 0.23 in./s (4.3 to 5.8 mm/s).,Blasting
+How does unusual confinement influence particle velocities at scaled distances in surface mining blasts?,"Unusual confinement, such as an excessively large burden, can lead to higher-than-expected particle velocities. Overlapping delays can double the maximum charge per delay and reduce the scaled distance by approximately 30%.",Blasting
+What is the significance of burden in blast design?,"Burden affects external blast effects such as ground motion; it is typically designed based on rules like six times the borehole diameter, influencing hole separation and overall blast efficiency.",Blasting

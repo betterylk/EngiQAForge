@@ -1,0 +1,131 @@
+﻿Question,Answer,Label
+"What are greenhouse gases, and which gases are considered major contributors?","Greenhouse gases are atmospheric constituents that absorb and retain infrared radiation, thereby contributing to the greenhouse effect. Major contributors include water vapor, carbon dioxide (CO₂), methane (CH₄), nitrous oxide (N₂O), and halocarbons such as chlorofluorocarbons (CFCs) and sulfur hexafluoride (SF₆).",Heat hazard control
+"What is the natural greenhouse effect, and how does it influence Earth's surface temperature?","The natural greenhouse effect involves atmospheric gases trapping terrestrial radiation, which results in Earth's surface temperature being approximately 60°F higher than it would be in the absence of these gases.",Heat hazard control
+Which atmospheric gases are primarily responsible for the greenhouse effect?,"The primary greenhouse gases include water vapor, carbon dioxide, methane, nitrous oxide, and halocarbons.",Heat hazard control
+What is the approximate concentration of carbon dioxide in the dry atmosphere?,The concentration of carbon dioxide in the dry atmosphere is approximately 0.036 percent.,Heat hazard control
+How has the atmospheric concentration of carbon dioxide changed from preindustrial times to recent years?,The atmospheric CO₂ concentration has increased from about 280 parts per million by volume (ppmv) in preindustrial times to approximately 385 ppmv in recent years.,Heat hazard control
+"What is the minimum temperature below which Selective Non-Catalytic Reduction (SNCR) should not be operated, particularly when burning high-sulfur coals?",SNCR requires a minimum temperature threshold; operational adjustments such as bypassing the economizer may be necessary to increase flue gas temperature during low-load conditions to ensure effective NOₓ reduction.,Heat hazard control
+"What is the typical temperature range for injecting SNCR reagents, and how does this range differ between ammonia and urea?","The effective temperature window generally spans from approximately **1650°F to 2100°F**. Ammonia-based SNCR operates effectively between **1560°F and 1920°F**, whereas urea-based SNCR is effective from **1830°F to 2100°F**.",Heat hazard control
+What was the primary objective of the demonstration of TRW’s clean coal combustion system?,To demonstrate an innovative power plant design integrating an advanced combustor with high- and low-temperature emissions control processes.,Heat hazard control
+"According to recent analyses, how are future greenhouse gas emissions trending?","Emissions are returning to the worst-case scenario, indicating escalating levels.",Heat hazard control
+Why is energy efficiency considered the most cost-effective method for reducing greenhouse gases?,Because it is the least expensive and most readily available method for GHG reduction.,Heat hazard control
+"According to ISO 1928-2009, which analytical technique is employed to determine the gross calorific value of solid mineral fuels?",The bomb calorimeter method.,Heat hazard control
+What property of coal is measured by ASTM D 2015-2000?,The gross calorific value of coal determined using an adiabatic bomb calorimeter.,Heat hazard control
+Which Australian standard details the method for determining the gross specific energy of coal and coke?,AS 1038.5-1998.,Heat hazard control
+Which Russian standard defines the procedure for assessing ash fusibility in coal samples?,GOST 2057-1982,Heat hazard control
+What is the calorific value (CV) of coal?,"The amount of heat released per unit mass of coal upon complete combustion, representing the specific energy content, including both gross calorific value and net calorific value.",Heat hazard control
+What is steam coal?,Steam coal is a type of coal that is not suitable for metallurgical processes and is primarily used for electric power generation due to its non-coking properties.,Heat hazard control
+What is the conversion factor from British thermal units (BTU) to kilocalories (kcal)?,"1 BTU ≈ 0.252 kcal; thus, multiplying BTU by 0.252 yields kcal.",Heat hazard control
+How do you convert British thermal units (BTU) to kilojoules (kJ)?,Multiply the energy in BTU by 1.055 to obtain the equivalent energy in kilojoules (kJ).,Heat hazard control
+What is the conversion factor from energy density units of BTU per cubic foot per degree Fahrenheit to kilojoules per cubic meter per degree Celsius?,Multiply by 20.932.,Heat hazard control
+What is the conversion factor from energy units of BTU per pound to kilocalories per kilogram?,Multiply by 1.8.,Heat hazard control
+How many kilojoules per kilogram are equivalent to one BTU per pound?,Approximately 2.326 kJ/kg.,Heat hazard control
+What is the conversion factor from energy density units of BTU per pound per degree Fahrenheit to kilojoules per kilogram per degree Celsius?,Multiply by 4.187.,Heat hazard control
+How many kilojoules per kilogram are equivalent to one calorie per gram?,Approximately 41.84 kJ/kg.,Heat hazard control
+How does excessive viscosity of the dense medium impact coal separation in static vessels?,"Excessive viscosity impairs separation efficiency, primarily due to high levels of fine coal and clay particles; cyclone operation is relatively less affected by viscosity within certain contamination limits.",Heat hazard control
+What are the maximum acceptable percentages of coal contamination in the medium at specific gravities of 1.35 to 1.40 and 1.65 to 1.70?,"40-50% contamination at 1.35 to 1.40 sp gr, and 25-30% at 1.65 to 1.70 sp gr.",Heat hazard control
+What is the maximum volume percentage of solids permissible in the medium for magnetite-coal and magnetite-clay mixtures?,About 30% solids for magnetite-coal mixtures and approximately 25% for magnetite-clay mixtures.,Heat hazard control
+How does temperature variation affect coal flotation performance?,"Temperature changes alter contact angles and surface wettability, thereby influencing the floatability of coal particles and overall flotation efficiency.",Heat hazard control
+What coal properties are desirable for molten metal heat holding and melting furnaces?,"Coal that is physically soft, with volatile matter exceeding 22%, a heat content of approximately 14,000–15,000 dry Btu/lb (32,564–34,890 kJ/kg), ash content below 0.75%, ash fusion temperature above 2600°F (1427°C), and moisture content less than 3%.",Heat hazard control
+How does the presence of inherent moisture influence the calorific value and heating characteristics of coal?,"Inherent moisture decreases the calorific value, increases coal consumption, and prolongs the heating time during combustion.",Heat hazard control
+How does increasing oxygen content in coal influence its properties?,"Increasing oxygen content decreases the calorific value, enhances moisture holding capacity, and reduces caking power.",Heat hazard control
+What is the function of regenerators in a coke oven heating system?,"Regenerators, constructed from fireclay bricks, recover heat from waste flue gases. They preheat combustion air and fuel gases—such as coke oven gas or blast furnace gas—before entering the burners, thereby enhancing energy efficiency. They operate on an alternating cycle of heating and cooling, typically switching every 30 minutes.",Heat hazard control
+How does the Boudouard reaction affect the temperature in the reducing zone of a rotary kiln?,"The Boudouard reaction is endothermic and helps maintain a lower bed temperature by absorbing heat, which prevents melting or sticking of the charge.",Heat hazard control
+"What is the maximum temperature reached during clinker formation in the kiln, and why is temperature control important?","The maximum temperature during clinker formation is approximately $1400^\circ\mathrm{C}$ to $1450^\circ\mathrm{C}$. Precise temperature control is essential to ensure proper sintering without fusion, thereby preventing damage to the kiln lining and minimizing fuel consumption.",Heat hazard control
+Describe the burning zone in the kiln and specify the temperature at which clinker formation initiates.,"The burning zone is the hottest region of the kiln, with temperatures around $1250^\circ\mathrm{C}$. It is where cement compounds begin to fuse, leading to clinker formation.",Heat hazard control
+What does the figure comparing the efficiency and CO2 emissions of different coal-fired boiler types illustrate?,It illustrates the efficiency and CO2 emissions per unit of electricity generated for various boiler types.,Heat hazard control
+What trend has been observed in the efficiency of coal burning from 2004 to 2012?,"The $\mathrm{CO}_2$ emissions per MWh of electricity generated from coal increased by 2.2% over this period, indicating a decline in efficiency.",Heat hazard control
+How has China’s energy efficiency changed from 2000 to 2014?,"- Improved by approximately 13%, from 370 gce/kWh to 321 gce/kWh",Heat hazard control
+How does heat release from coal power plants influence environmental warming?,"The release of heat from power plants contributes to the warming of the biosphere by adding thermal energy to the environment, in addition to greenhouse gas emissions.",Heat hazard control
+How does human energy consumption influence global warming according to the law of conservation of energy?,"Energy produced by human activities, which is not derived from solar radiation, is ultimately converted into heat. This heat adds to the Earth's energy budget, contributing to warming of the biosphere or being radiated into space, regardless of changes in CO₂ levels.",Heat hazard control
+What is the purpose of the Sapozhnikov Plastometric Test?,The test aims to measure the thickness of the plastic layer and assess the degree of shrinkage of coal during its transformation process.,Heat hazard control
+What is the typical maximum Y-value observed for coking coal in the Sapozhnikov test?,"The maximum Y-value generally ranges from 5 to 35 mm, with hard coking coal often exceeding 25 mm.",Heat hazard control
+What does the X-value in the Sapozhnikov test represent?,"The X-value indicates the extent of sample shrinkage, expressed as a percentage, typically ranging from 0% to 35%.",Heat hazard control
+What is the conversion factor from 1 British thermal unit (BTU) to kilojoules?,"$1\,\text{BTU} = 1.0551\,\text{kJ}$",Heat hazard control
+"In the context of heat exchangers within a Rankine cycle, what are pinch points?","Pinch points are locations where the minimum temperature difference between the two fluids occurs, specifically at the points labeled $c - 5$ and $\bar{u} - 1$, which influence heat transfer effectiveness.",Heat hazard control
+What is a primary limitation of using steam as the working fluid in power cycles concerning maximum temperature?,"The maximum temperature achievable is about 500°C, which is below the critical temperature of 375°C, requiring extensive superheating and limiting the heat addition process.",Heat hazard control
+"What is the typical maximum steam temperature in a power cycle, and how does it compare to the temperature in a dry bottom pulverized coal furnace?","The maximum steam temperature generally does not exceed approximately $\delta D O \cong C$, which is significantly lower than the furnace temperature of about 1300°C.",Heat hazard control
+What is the mathematical expression for the partial derivative of efficiency \( \eta \) with respect to \( Q_{2} \) in the thermodynamic model?,"\[
+\frac{\partial \eta}{\partial Q_{2}} = \frac{ \left[ (Q_{1} + Q_{2}) \left\{ (1 - \eta_{1}) Q_{1} \frac{\partial \eta_{2}}{\partial Q_{2}} + Q_{2} \frac{\partial \eta_{2}}{\partial Q_{2}} + \eta_{2} \right\} - \left( \eta_{1} Q_{1} + \eta_{2} \left[ (1 - \eta_{1}) Q_{1} + Q_{4} \right] \right) }{ (Q_{1} + Q_{2})^{2}}
+\]",Heat hazard control
+Under what condition does additional fuel firing in the heat recovery steam generator (HRSG) enhance the overall efficiency?,"When  
+\[
+1 \times \frac{\partial \eta}{\partial \rho_{2}} > 0
+\]  
+which is equivalent to the inequality:  
+\[
+\left\{ (1 - \eta_{1}) Q_{1} + Q_{2} \right\} \frac{\partial \eta_{2}}{\partial Q_{2}} + \eta_{2} > \frac{ \eta_{1} Q_{1} + \eta_{2} \left[ (1 - \eta_{1}) Q_{1} + Q_{4} \right] }{Q_{1} + Q_{2}}
+\]  
+indicating that increasing fuel input in the HRSG improves the overall plant efficiency under this condition.",Heat hazard control
+How is the mole fraction of water vapor ($x_{H_2O}$) in the combustion gases calculated?,"\[
+x_{H_2O} = \frac{n_{H_2O}}{n_{\text{total}}} = \frac{n_{H_2O}}{n_{CO_2} + n_{CO} + n_{O_2} + n_{SO_2} + n_{N_2O} + n_{H_2O}}
+\]",Heat hazard control
+How is the partial pressure of water vapor ($p_{H_2O}$) in the flue gases determined at a total pressure of 1 atm?,"\[
+p_{H_2O} = x_{H_2O} \times 1\, \text{atm} = x_{H_2O}\, \text{atm}
+\]",Heat hazard control
+"In the context of heat of combustion, what energy terms are ignored in the basic energy balance for a system?","Chemical, electrical, and magnetic energy terms.",Heat hazard control
+"In a steady-flow chemically reactive system, what is the general form of the energy equation ignoring kinetic and potential energy changes?",$$H_R + Q_{CV} = H_P + W_{CV}$$,Heat hazard control
+What do the symbols $H_R$ and $H_P$ denote in the context of the heat of combustion energy equation?,"They represent the enthalpies of the reactants ($H_R$) and the products ($H_P$), respectively.",Heat hazard control
+What distinguishes the higher heating value (HHV) from the lower heating value (LHV) in combustion processes?,"The higher heating value (HHV), also known as the higher calorific value (HCV), accounts for the heat released when water in the combustion products is in the liquid state. The lower heating value (LHV), or lower calorific value (LCV), accounts for the heat released when water remains in vapor form in the products.",Heat hazard control
+What is the definition of the adiabatic or theoretical flame temperature in combustion processes?,"The adiabatic or theoretical flame temperature is the maximum temperature attained during combustion of a given fuel-air mixture, assuming complete combustion with the stoichiometric amount of pure oxygen or air, and no heat losses to the surroundings.",Heat hazard control
+"What is the calculated value of the enthalpy difference ΔH, and what parameters are used in its calculation?","The enthalpy difference is $\Delta H = 1842.3\, \text{meters}$, calculated using the formula:  
+$$
+\Delta H = \frac{2.62 \times \sqrt{T_g} \times 10^3}{v} - 0.029 \times \frac{m}{v}
+$$  
+where $T_g$ is the gas temperature, $m$ is the flow rate, and $v$ is the velocity.",Heat hazard control
+"What is the regenerator effectiveness \( e^{-z} \), and what is its value in the given example?","The regenerator effectiveness is \( e^{-z} = 0.78 \), calculated as  
+$$
+e^{-z} = \frac{x_5 - x_2}{T_4 - T_2}
+$$  
+and it indicates the efficiency of heat exchange within the regenerator.",Heat hazard control
+What is the maximum cycle temperature \( T_5 \) as specified in the example?,"The maximum temperature \( T_5 \) is \( 738\, \text{K} \).",Heat hazard control
+"How does the reaction rate depend on temperature, activation energy, and concentration of combustible matter?",The reaction rate increases rapidly with temperature; an increase in activation energy tends to decrease the rate; and an increase in the concentration of combustible matter leads to a higher reaction rate.,Heat hazard control
+What is the primary heat transfer mechanism in a fire-tube boiler?,"Heat transfer occurs from hot flue gases flowing through the tubes to the surrounding water, leading to **nucleate boiling** and the formation of steam.",Heat hazard control
+What is the function of an economiser in a boiler system?,"It raises the temperature of feedwater close to saturation temperature by utilizing hot flue gases, thereby improving overall efficiency.",Heat hazard control
+What is the typical temperature range of flue gases exiting the last superheater or reheater used in economisers?,Between approximately 370°C and 540°C.,Heat hazard control
+What is the primary function of a superheater in a steam cycle?,"The superheater transfers heat to saturated steam to increase its temperature, which enhances cycle efficiency, reduces moisture content in the last stages of the turbine, and improves turbine internal efficiency.",Heat hazard control
+"Where are convective superheaters typically located within a boiler, and what is their main mode of heat transfer?","Convective superheaters are generally located in the convective zone of the furnace, usually upstream of the economiser, and they primarily transfer heat through convection.",Heat hazard control
+How does the flame temperature (\(T_f\)) affect the radiative heat flux (\(\mathcal{Q}_{RSH}\)) in superheaters?,"The radiative heat flux is proportional to the fourth power of the flame temperature, expressed as \(\mathcal{Q}_{RSH} \propto T_f^4\), indicating that increases in \(T_f\) lead to significant increases in radiative heat transfer.",Heat hazard control
+Why does the flame temperature (\(T_f\)) exhibit weak dependence on load during superheater operation?,"Because increasing load results in higher steam flow rates, which reduce the heat transfer per unit mass flow and consequently lower the exit steam temperature. This effect counteracts the influence of load on \(T_f\), leading to a relatively stable flame temperature.",Heat hazard control
+What is the typical steam velocity in radiant superheaters?,Approximately 7.5 meters per second.,Heat hazard control
+Why is precise control of superheat temperature critical in power plants?,"Accurate superheat temperature control is essential because it influences plant efficiency; a reduction of approximately 20–50°C in superheat temperature can increase the heat rate by about 1%. Conversely, excessively high superheat temperatures can lead to damage of tubes and blades.",Heat hazard control
+What is the calculated scale deposition rate in superheater tubes?,0.553 kg/day,Heat hazard control
+What is the significance of the dew point temperature in the context of air-water vapor mixtures?,"It is the temperature at which water vapor becomes saturated at a given partial pressure, indicating the onset of condensation during cooling.",Heat hazard control
+What is the governing heat flow equilibrium equation along a vertical cross-section of a mountain?,"The temperature distribution satisfies the Laplace equation: 
+$$
+\frac{\partial^2 \theta}{\partial x^2} + \frac{\partial^2 \theta}{\partial y^2} = 0,
+$$
+where $\theta$ is temperature, and $x$, $y$ are rectangular spatial coordinates.",Heat hazard control
+What is the general form of the temperature distribution $\theta$ over a regular undulating surface?,"The temperature can be expressed as:
+$$
+\theta = C_1 \log \left\{ A + \sqrt{A^2 - 1} \right\} + C_2,
+$$
+where
+$$
+A = e^{2x/b} + \sqrt{1 - \left( \frac{2 \cos 2y}{b} - e^{2x/b} \right)^2},
+$$
+and $C_1$, $C_2$ are constants, with $b$ representing the spatial period of the undulations.",Heat hazard control
+What does the parameter $b$ represent in the context of temperature distribution equations?,"The parameter $b$ denotes the spatial period of the undulating temperature pattern, corresponding to the wavelength of the isotherm undulations.",Heat hazard control
+Why is energy consumption more critical in underground mining compared to surface mining?,"Underground mining requires more energy due to the need to access deeper ore bodies, which often have lower grades, and the necessity to handle larger quantities of gangue material for disposal, leading to higher overall energy demands.",Heat hazard control
+What is the typical heat input required to evaporate water in heap leaching processes?,Between 5 and 8 calories per gram of water evaporated.,Heat hazard control
+What are the four typical clinical presentations of heat stress in mining environments?,"The four typical presentations are heat fatigue, heat cramps, heat exhaustion, and heat stroke.",Heat hazard control
+What are the symptoms indicative of heat exhaustion caused by heat stress?,"Symptoms include dizziness, sweating, headaches, weakness, nausea, and vomiting.",Heat hazard control
+"What characterizes heat stroke, and what are its common clinical features?","Heat stroke is characterized by failure of the thermoregulatory center, presenting with a body temperature above $41.1^\circ$C ($106^\circ$F), confusion, collapse, and hot, dry skin.",Heat hazard control
+What are the four mechanisms involved in heat exchange for thermoregulation?,"The four mechanisms are convection, conduction, radiation, and evaporation.",Heat hazard control
+What management strategies are recommended to reduce heat stress risk in mining operations?,"Implement environmental controls, increase fluid intake to approximately 200 mL every 20 minutes, regulate physical exertion through scheduled work breaks, establish acclimatization programs, and address personal risk factors such as age, obesity, medical conditions, and history of heat-related disorders.",Heat hazard control
+What is the primary cause of heat in deep underground mines?,"Autocompression, which occurs when a column of air moving downward is compressed, resulting in an increase in temperature.",Heat hazard control
+What is the maximum allowable wet bulb globe temperature (WBGT) for continuous moderate-rate work?,"WBGT should be less than or equal to $27\,^\circ\mathrm{C}$.",Heat hazard control
+What is the formula used to calculate the wet bulb globe temperature (WBGT)?,"$$
+\mathrm{WBGT} = 0.7 \times \mathrm{NWB} + 0.3 \times \mathrm{GT}
+$$  
+where NWB is the natural wet bulb temperature and GT is the globe temperature, both measured in degrees Celsius.",Heat hazard control
+Which parameters are necessary to determine the effective temperature in a mine environment?,"Dry bulb temperature, wet bulb temperature, and air velocity.",Heat hazard control
+What is the observed range of wet bulb temperature ($t_w$) for acclimatized workers at a gold mine?,Between 26.7°C and 29.4°C.,Heat hazard control
+What is the maximum wet bulb globe temperature (WBGT) value indicating the threshold for corrective action in underground mining conditions?,Less than 32.2°C.,Heat hazard control
+What is the maximum wet bulb temperature ($t_w$) considered safe for acclimatized workers in underground mining operations?,Less than or equal to 27.8°C.,Heat hazard control
+What is the maximum effective temperature ($E T$) deemed acceptable for acclimatized workers in underground mining environments?,Less than or equal to 26.6°C.,Heat hazard control
+How does the wet bulb temperature ($t_w$) vary with air velocity in underground mining conditions?,It ranges from approximately 28°C at an air velocity of 0.77 m/s to about 30°C at 1.99 m/s.,Heat hazard control
+What measures can be implemented if two heat stress indices exceed safe operational limits in a mine?,"Install ventilation and/or air conditioning systems, isolate heat sources through insulation or blocking, or implement administrative controls.",Heat hazard control
+What administrative controls are effective in reducing heat stress among underground miners?,"Heat acclimatization programs, selective work assignments, adjustments to work-rest schedules, rotating personnel, providing cooled rest areas, supplying cold drinking water, and administering salt tablets.",Heat hazard control
+What is the typical maximum discharge pH limit set by regulatory standards to protect aquatic ecosystems?,The maximum allowable discharge pH is generally specified to be between 8.5 and 9.0 to minimize ecological impact.,Heat hazard control
+What pH level do bauxite residues (red mud) typically exhibit?,Bauxite residues (red mud) typically have a pH greater than 12.,Heat hazard control

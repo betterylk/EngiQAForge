@@ -1,0 +1,194 @@
+﻿Question,Answer,Label
+What seismic techniques are used for shallow coal exploration?,Seismic methods such as cross-hole seismic profiling and refraction seismic techniques are employed for shallow coal exploration.,Tunneling and roadway engineering
+How does the GPR system enhance the detection of small coal structures?,"By improving seismic diffraction detection, which allows for better resolution of small-scale features.",Tunneling and roadway engineering
+How is a Baum-type jig typically arranged?,"It consists of a U-shaped chamber with the jigging chamber located on the left side of a central partition and the air chamber on the right, divided into cells by vertical partitions extending from the bottom to the air chest, with air valves controlling the intake and exhaust of air.",Tunneling and roadway engineering
+What is the role of a cam in time-sequencing control equipment?,"A cam varies control points or initiates/stops processes at predetermined times, driven by a motor, and is commonly used in program controllers to sequence operations.",Tunneling and roadway engineering
+How many times and for what duration is the plus 1 mm fraction tumbled in the drum during the test?,"Three consecutive times, each for 5 minutes at 50 rpm.",Tunneling and roadway engineering
+What is the purpose of screening and weighing the plus 1 mm fraction after each tumbling?,"To determine the mass of the plus 1 mm fraction after each tumbling, which is used to calculate the Roga Index.",Tunneling and roadway engineering
+What are the primary purposes of drilling in coal mining operations?,"Drilling serves multiple purposes, including:  
+- Confirming mineral presence and understanding rock structures.  
+- Obtaining core samples to assess ground pressure and inform foundation design.  
+- Determining fault throw.  
+- Draining gas or water from old workings.  
+- Installing cables, signal wires, pipes, or water pipes underground.  
+- Drilling tube wells for water supply.  
+- Fragmenting rock or minerals in mechanized quarries.  
+- Injecting cement during shaft sinking (cementation method).  
+- Ventilating underground mine workings.",Tunneling and roadway engineering
+What is the primary function of a Tunnel Boring Machine (TBM) in tunneling operations?,To excavate tunnels through rock or soil during tunneling processes.,Tunneling and roadway engineering
+What is the formula used to determine the height of the stack in a boiler system?,The stack height \( H \) is calculated as:,Tunneling and roadway engineering
+How is the velocity of a pressure pulse in a fluid related to the change in pressure and density?,"The velocity of the pressure pulse, also known as the sound velocity, is given by  
+$$ c = \sqrt{\frac{dp}{d\rho}} $$  
+where \( dp \) is the differential change in pressure and \( d\rho \) is the differential change in density.",Tunneling and roadway engineering
+What is the steady flow energy equation for adiabatic steam flow through a convergent-divergent nozzle when potential energy changes are neglected?,\(h_{ij} + \frac{V_0^2}{2} = h_1 + \frac{V_1^2}{2}\),Tunneling and roadway engineering
+How can the exit velocity of steam from a nozzle be estimated when the inlet velocity is negligible?,\(V_f = \sqrt{2 (h_0 - h_1) \times 10^3} = 44.72 \times \sqrt{h_0 - h_1}\) m/s,Tunneling and roadway engineering
+What does the enthalpy drop $(h_0 - h_1)$ across a nozzle represent in the velocity calculation?,"It represents the difference in specific enthalpy between the inlet and outlet of the nozzle, which is directly related to the kinetic energy gained by the fluid during expansion.",Tunneling and roadway engineering
+What is the condition for isentropic flow in a nozzle in terms of entropy and enthalpy?,"The flow is isentropic when the change in entropy is zero, which implies that $T\,ds = dh - v\,dp = 0$, indicating an adiabatic and reversible process with no entropy change.",Tunneling and roadway engineering
+How is the isentropic enthalpy difference $(h_{ij} - h_l)$ related to the integral of specific volume and pressure change?,"The enthalpy difference is given by:  
+$$h_{ij} - h_l = - \int v\,dp$$",Tunneling and roadway engineering
+What is the expression for the isentropic velocity of steam at the throat or critical velocity in a convergent-divergent nozzle?,"The critical velocity is:  
+$$V^{**} = 44.72 \times \sqrt{h_0 - h^*}$$",Tunneling and roadway engineering
+What is the significance of the critical pressure ratio $p^* / p_0$ in steam nozzle flow?,"The critical pressure ratio indicates the pressure at which the flow reaches sonic velocity at the nozzle throat, corresponding to maximum mass flow rate and optimal expansion conditions.",Tunneling and roadway engineering
+How is the critical pressure ratio $p^* / p_0$ derived mathematically in the context of steam flow through a nozzle?,"The critical pressure ratio is given by  
+$$\frac{p^*}{p_0} = \left( \frac{2}{k + 1} \right)^{\frac{k}{k - 1}}$$  
+where $k$ is the specific heat ratio of the steam.",Tunneling and roadway engineering
+What is the expression for the velocity of steam at the critical point in a convergent-divergent nozzle?,"The velocity at the critical point, $V^{**}$, is given by  
+$$V^{**} = 44.72 \times \sqrt{h_0 - h^*}$$  
+where $h_0$ is the total (stagnation) enthalpy and $h^*$ is the enthalpy at the critical point.",Tunneling and roadway engineering
+What is the maximum mass flow rate of steam through a nozzle related to?,"The maximum mass flow rate depends on the pressure ratio $p / p_{max}$ and occurs at the critical pressure ratio $p^* / p_0$, where the flow reaches its maximum discharge.",Tunneling and roadway engineering
+"What is the formula for the change in tangential velocity component, \(\Delta \tilde{V}_{\oplus}\), in the turbine velocity analysis?","\[
+\Delta \tilde{V}_{\oplus} = V_{\parallel} \cos \alpha - V_2 \cos \delta = V_I \cos \alpha - V_b - k_I = V_I \cos \alpha - V_b - k_b \left( \frac{V_I \cos \alpha - V_b}{\cos \beta_I \cos \gamma} \right) = (V_1 \cos \alpha - V_b) \left[ 1 - k_b \frac{\cos \gamma}{\cos \beta_I} \right]
+\]",Tunneling and roadway engineering
+"How is the relation between the rate of change of velocity, \(\dot{V}_{to}\), and the velocities \(V_i\) and \(V_b\) expressed?","\[
+\dot{V}_{to} = (V_i \cos \alpha - V_b) (1 + k_b)
+\]",Tunneling and roadway engineering
+What condition characterizes blades as symmetrical in turbine design?,"Blades are symmetrical if the blade angles are equal, i.e., $\beta_{1} = \beta_{2}$.",Tunneling and roadway engineering
+What is the expression for the tangential thrust $P_{t}$ exerted by the jets on the blades?,The tangential thrust is given by $P_{t} = \dot{\phi}_{s} = \Delta \dot{V}_{\text{in}}^{\dagger}$.,Tunneling and roadway engineering
+How is the axial thrust $P_{a}$ produced in turbines calculated?,"The axial thrust is calculated as $P_{a} = \varpi_{s} \times \Delta \dot{F}_{a}^{r}$, where $\Delta \dot{V}_{a} = V_{r1} \sin \beta_{l} - V_{r2} \sin \beta_{r}$.",Tunneling and roadway engineering
+"What is the formula for the work done by the blades, $W_{D}$?",The blade work is $W_{D} = P_{t} \times \dot{V}_{b} = \varpi_{s} \times \Delta \dot{F}_{t0} \times \dot{V}_{b}$.,Tunneling and roadway engineering
+How is the energy imparted to the blades via the jet flow expressed?,The energy input to the blades is expressed as the kinetic energy of the jets: $\dot{E} = \dot{\omega}_{5} \times \frac{\dot{F}_{i}^{2}}{2}$.,Tunneling and roadway engineering
+"What is the formula for blading efficiency, denoted as $\eta_{b}$?","\(\eta_{b} = \frac{2 \, \dot{V}_{m} \, \dot{V}_{b}}{\dot{V}_{l}^{2}}\)",Tunneling and roadway engineering
+"How is the diagram efficiency, denoted as $\eta_{D}$, expressed in terms of velocity components?","\(\eta_{D} = \frac{2 \, (\dot{V}_{1} \cos \alpha - \dot{V}_{b}) \, (1 + k_{b}) \, \dot{V}_{b}}{\dot{V}_{1}^{2}} = \frac{2 \, \dot{V}_{b} \left( \frac{\dot{V}_{1} \cos \alpha}{\dot{V}_{b}} - 1 \right) (1 + k_{b})}{\dot{V}_{1}^{2}}\)",Tunneling and roadway engineering
+"How is the velocity ratio, denoted as $p$, defined in the context of impulse turbine blade analysis?",\(p = \frac{\dot{V}_{H}^{r}}{\dot{V}_{1}}\),Tunneling and roadway engineering
+"What is the expression for the maximum diagram efficiency, $(\eta_{D})_{\max}$, in terms of the nozzle angle $\alpha$ and blade loss factor $k_{b}$?","\[
+(\eta_{D})_{\max} = \frac{1 + k_{b}}{2} \times \cos^{2} \alpha
+\]",Tunneling and roadway engineering
+"What is the optimum velocity ratio, $\rho_{\text{opt}}$, for impulse blading?",\(\rho_{\text{opt}} = \frac{\cos \alpha}{2}\),Tunneling and roadway engineering
+What are the primary causes of pressure drop within a turbine?,"Pressure drop occurs both across the nozzles or fixed blade rows and within the moving blade rows, primarily due to steam expansion and the shape of the nozzle-shaped channels.",Tunneling and roadway engineering
+How is the degree of reaction (R) in a turbine mathematically defined?,"The degree of reaction is given by  
+$$ R = \frac{\dot{\Delta} h_{mb}}{\dot{\Delta} h_{fb} + \dot{\Delta} h_{mb}} $$  
+where \(\dot{\Delta} h_{mb}\) and \(\dot{\Delta} h_{fb}\) are the enthalpy drops in the moving blades and fixed blades, respectively.",Tunneling and roadway engineering
+What is the value of the degree of reaction (R) in a pure impulse turbine where there is no enthalpy drop in the moving blades?,"In a pure impulse turbine, \( R = 0 \), indicating that all the enthalpy drop occurs in the nozzles, with no enthalpy change in the moving blades.",Tunneling and roadway engineering
+"What is the value of the degree of reaction (R) in a pure reaction turbine, such as Hero's turbine?","In a pure reaction turbine, \( R = 1 \), meaning that the entire enthalpy drop occurs within the blades, with no enthalpy change in the nozzles.",Tunneling and roadway engineering
+How are the enthalpy drops in fixed and moving blades related in a 50% reaction turbine?,"The enthalpy drops in fixed and moving blades are equal, with \(\Delta h_{fb} = \Delta h_{mb} = \frac{\Delta h_{stag}}{2}\).",Tunneling and roadway engineering
+How does the velocity component change in the velocity diagram of a 50% reaction turbine compared to impulse turbines?,The velocity component \( r_{\perp} \) increases from \( B E \) to \( B C \) due to additional expansion of steam within the blade channels.,Tunneling and roadway engineering
+What is the significance of the velocity component \( V_{rl} \) and the blade inclination angle \(\beta_l\) in turbine blade analysis?,"The velocity component \( V_{rl} \) corresponds to the relative velocity of steam in the blade passage, with \( V_{rl} = V_2 \), and the blade inclination angle \(\beta_l\) relates to the blade's orientation, given by \(\beta_l = 180^\circ - \delta\).",Tunneling and roadway engineering
+Why are the blades in a 50% reaction turbine unsymmetrical?,"Because the blade angles on the inlet and outlet sides are different, i.e., \(\beta_1 \neq \beta_2\), indicating asymmetry in blade geometry.",Tunneling and roadway engineering
+What causes axial thrust in a 50% reaction turbine?,"The axial thrust is caused by the pressure difference across the blades, since there is no change in axial velocity component (\(\Delta V_{a}^r = 0\)).",Tunneling and roadway engineering
+How is the change in tangential velocity \(\Delta V_{tf}\) expressed in turbine blade analysis?,"The change in tangential velocity is given by:  
+$$\Delta V_{tf} = V_l \cos \alpha - V_2 \cos \delta = 2 V_l \cos \alpha - V_b$$",Tunneling and roadway engineering
+What is the expression for the change in force \(\Delta F_{qq}\) acting on the turbine blade?,"The change in force is:  
+$$\Delta F_{qq} = 2 V_l \cos \alpha - V_b$$",Tunneling and roadway engineering
+How is the work done per unit mass of steam \(W_D\) related to velocity components?,"The work done per unit mass of steam is:  
+$$W_D = (2 V_l \cos \alpha - V_b) V_b$$",Tunneling and roadway engineering
+What is the formula for the energy input to the blades per unit mass of steam?,"\(\frac{V_1^2}{2} + \frac{V_{t2}^2 - V_{t1}^2}{2}\), which simplifies to \(\frac{V_1^2}{2} + \frac{V_1^2}{2} - \frac{V_{t1}^2}{2}\).",Tunneling and roadway engineering
+What is the expression for the residual velocity \(V_{r1}\) of the fluid after passing through the blades?,\(V_{r1}^2 = V_1^2 + V_b^2 - 2 V_1 V_b \cos \alpha\).,Tunneling and roadway engineering
+How is the input energy to the regenerator calculated based on velocities?,\(\frac{V_1^2}{2} - \frac{V_1^2 + V_b^2 - 2 V_1 V_b \cos \alpha}{2}\).,Tunneling and roadway engineering
+What is the formula for the efficiency \(\eta_D\) of the blades?,\(\eta_D = \frac{2 ( 2 V_l \cos \alpha - V_b ) V_b}{V_l^2 - V_b^2 + 2 V_l V_b \cos \alpha}\).,Tunneling and roadway engineering
+How is the velocity ratio \(\rho\) defined in the context of blade efficiency?,"\(\rho = \frac{V_{b}}{V_{l}}\), representing the ratio of blade velocity to inlet velocity.",Tunneling and roadway engineering
+How does the isentropic enthalpy drop of a 50% reaction stage compare to that of a simple impulse stage and a 2-row Curtis stage?,The isentropic enthalpy drop for a 50% reaction stage is approximately one-quarter of that for a simple impulse stage and one-eighth of that for a 2-row Curtis stage.,Tunneling and roadway engineering
+What is the approximate number of simple impulse stages equivalent to a 2-row Curtis stage?,A 2-row Curtis stage is approximately equivalent to four simple impulse stages.,Tunneling and roadway engineering
+How is the total number of stages ($n$) required for a specified total isentropic enthalpy drop calculated?,"The total number of stages is given by  
+$$ n = \frac{(\Delta h_s)_{\text{total}}}{(\Delta h_s)_{\text{per stage}}} $$",Tunneling and roadway engineering
+"Given a blade tip velocity $V_b = 320\,\text{m/s}$ and a blade angle $\alpha = 10^\circ$, what are the approximate isentropic enthalpy drops for impulse, reaction, and 2-row Curtis stages?","- Impulse stage: approximately $221.64\,\text{kJ/kg}$  
+- Reaction stage: approximately $110.82\,\text{kJ/kg}$  
+- 2-row Curtis stage: approximately $886.56\,\text{kJ/kg}$",Tunneling and roadway engineering
+How does the number of reaction stages compare to impulse or pressure stages for achieving the same turbine power output?,"Reaction stages typically require about twice as many stages as impulse or pressure stages, and approximately eight times as many as 2-row Curtis stages.",Tunneling and roadway engineering
+How is the number of remaining stages after an initial Curtis stage estimated?,"The number of remaining stages, $n$, is estimated by the formula:  
+$$
+n = \frac{(\Delta h_s)_{\text{total}} - (\Delta h_s)_{\text{Curtis}}}{(\Delta h_s)_{\text{single stage}}}
+$$",Tunneling and roadway engineering
+"What parameters are represented by N, MB, GB, and FB in the turbine stage formula?","- **N**: Nozzle  
+- **MB**: Moving blades  
+- **GB**: Guide blades  
+- **FB**: Fixed blades",Tunneling and roadway engineering
+What is the purpose of having a small degree of reaction (10% or less) in some turbine stages?,"To produce a small pressure drop across the buckets, which helps keep the buckets filled with steam and maintains positive shaft thrust.",Tunneling and roadway engineering
+"What are the two primary categories of losses in a steam turbine, and where do they occur?","The two main categories are:  
+- Internal losses, which occur due to steam flow within the turbine casing.  
+- External losses, which occur outside the turbine casing.",Tunneling and roadway engineering
+What are the internal losses associated with a steam turbine?,"Internal losses include:  
+- Losses in regulating valves  
+- Nozzle friction losses  
+- Blade friction losses  
+- Disc friction losses  
+- Partial admission losses  
+- Gland leakage losses  
+- Residual velocity losses  
+- Carry-over losses",Tunneling and roadway engineering
+"How is the total axial thrust on turbine blades with multiple rings calculated, and what do the parameters represent?",The total axial thrust \( T \) is calculated by summing the pressure-induced forces on each blade ring:,Tunneling and roadway engineering
+"Why are dummy or balance pistons used in reaction turbines, and how do they function?","Dummy or balance pistons are employed to counteract the axial thrust generated by the turbine. They produce an equal and opposite force, thereby balancing the axial load and preventing excessive stress on the turbine bearings.",Tunneling and roadway engineering
+"How is the work done \(W_D\) in a turbine stage calculated using the specific work \(\tilde{\omega}_s\), the change in velocity \(\Delta V_c\), and blade velocity \(V_b\)?","The work done per unit mass in the turbine stage is given by  
+$$W_D = \tilde{\omega}_s \times \Delta V_c \times V_b.$$  
+For example, if \(\tilde{\omega}_s = 327.334\, \mathrm{kJ/kg}\), \(\Delta V_c = 130\, \mathrm{m/s}\), and \(V_b = 1\, \mathrm{m/s}\), then  
+$$W_D = 327.334 \times 130 \times 1 = 42.55\, \mathrm{kJ/kg}.$$",Tunneling and roadway engineering
+What is the flow angle of the turbine relative to its axis?,The flow over the runner occurs at an angle of 45° to the axis.,Tunneling and roadway engineering
+"What method is used to maintain constant speed in turbine testing, and how does it influence the head?",Constant speed is achieved by regulating the gate opening (discharge) as the load varies; this regulation may cause the head to remain constant or vary depending on the specific setup.,Tunneling and roadway engineering
+How does turbine efficiency change with load according to efficiency versus load curves?,"Turbine efficiency generally increases with load, reaching its maximum at full or rated load. Kaplan and Pelton turbines tend to maintain high efficiency over a broader part-load range compared to Francis or fixed-blade turbines.",Tunneling and roadway engineering
+How do power output and overall efficiency vary with discharge in a hydraulic turbine at constant head?,"Power output is directly proportional to discharge when head is constant, resulting in a linear relationship between power and discharge. Overall efficiency increases with discharge and tends to stabilize beyond a certain discharge value.",Tunneling and roadway engineering
+"What are the constant efficiency curves in turbine performance, and how is the optimal operating point identified on these curves?",These are called universal characteristic curves. The optimal performance point is determined by drawing a vertical line at a specific discharge that intersects the maximum efficiency curve; connecting these points across different discharges yields the best performance curve.,Tunneling and roadway engineering
+Define 'runway speed' in turbine operation and specify its typical relation to the turbine's optimum speed.,Runway speed is the maximum turbine speed attained under no load and without governing action. It typically ranges from approximately 1.8 to 2.3 times the turbine's optimum operating speed.,Tunneling and roadway engineering
+What is the formula for the optimal pressure ratio \( r_p \) in a Brayton cycle with intercooling?,"\[
+r_{p,\text{opt}} = \left( \frac{T_{\text{max}}}{T_{\text{min}}} \right)^{ \frac{\overline{\gamma}}{2(\overline{\eta} - 1)} }
+\]",Tunneling and roadway engineering
+"How is the velocity at the tip of the moving blades, \(V_{w_{t i r}}\), calculated?","\[
+V_{w_{t i r}} = \frac{503 \times 0.225}{0.185} \approx 611.76\, \text{m/s}
+\]",Tunneling and roadway engineering
+"What is the calculated change in velocity, \(\Delta V_{w r}\)?","\[
+\Delta V_{w r} = \frac{\Delta V_{w_s} \times V_{b_s}}{V_{b_s}} = \frac{232593.68}{296} \approx 7285.79\, \text{m/s}
+\]",Tunneling and roadway engineering
+"What is the formula for the degree of reaction, \(R\), at the tip of the blade?","\[
+R = \frac{V_f \left( \tan \beta_2 - \tan \beta_1 \right)}{2 V_b'}
+\]",Tunneling and roadway engineering
+"What is the calculated degree of reaction, \(R\), at the blade tip?","\[
+R = \frac{393 \times \left( \tan 54.23^\circ - \tan 0.44^\circ \right)}{2 \times 424} \approx 0.64 \quad \text{or} \quad 64\%
+\]",Tunneling and roadway engineering
+"What is the calculated degree of reaction, \(R\), at the blade root?","\[
+R = \frac{393 \times \left( \tan 50.1^\circ - \tan 38.78^\circ \right)}{2 \times 296} \approx 0.26 \quad \text{or} \quad 26\%
+\]",Tunneling and roadway engineering
+Which engineers first recognized the importance of residual stresses in rocks and proposed that horizontal force components are comparable in magnitude to vertical components?,"Heim and Rziha, German tunnel engineers, in the late 19th and early 20th centuries.",Tunneling and roadway engineering
+What are the main components of a shear test setup for rock blocks?,"The setup includes a shear force, $P$, with a horizontal component, $H$, applied to induce shear failure in rock blocks attached to a base rock. The blocks are enclosed within rigid metallic frames, and saturation conditions are maintained throughout the test.",Tunneling and roadway engineering
+How are shear failure criteria interpreted in in situ shear tests on rock blocks?,"Failure is interpreted using Coulomb's failure lines on a $(\sigma, \tau)$ diagram, considering the maximum tangential stress and the inversion of vertical displacement observed on the downstream side of the block.",Tunneling and roadway engineering
+How is a two-dimensional body subdivided for stress analysis in finite element analysis?,"The body is divided into small elements, typically triangular or rectangular, connected only at their nodal points.",Tunneling and roadway engineering
+What assumption is made about displacements at each node in finite element stress analysis?,"Displacements in the x and y directions are assigned at each node, such as node \(i\).",Tunneling and roadway engineering
+What are the main features of the New Austrian Tunnelling Method (NATM) as applied in underground railway construction?,"Utilization of instrumented test sections for reliable design data, control of tunnel excavation, minimal ground settlements, and the ability to compare design calculations with actual conditions.",Tunneling and roadway engineering
+What measures are implemented during NATM tunneling to ensure ground stability in challenging geological conditions?,"Groundwater lowering, immediate installation of ground anchors, application of 50 mm thick shotcrete, and reinforcement with pneumatically applied concrete of 200 to 250 mm thickness.",Tunneling and roadway engineering
+"Based on experience from the Tauern mountain range, what is the primary structural role of rock anchors in highly stressed rock formations?",To incorporate the rock mass into the support system and effectively compensate for disturbed force equilibrium caused by excavation.,Tunneling and roadway engineering
+What is the maximum allowable progressive rock movement in tunneling supported by the New Austrian Tunneling Method (NATM)?,Up to 400 to 500 mm.,Tunneling and roadway engineering
+Why are gaps left in the shotcrete lining during NATM tunneling?,To accommodate deformation of steel mesh and allow adjustment of steel arches as rock movements occur.,Tunneling and roadway engineering
+"What is the expression for the tangential stress \(\sigma_t\) in terms of the radial stress \(\sigma_r\), cohesion \(\sigma_c\), and the parameter \(\zeta\)?","\[
+\sigma_t - \zeta \sigma_r - \sigma_c = 0
+\]",Tunneling and roadway engineering
+What is the definition of the parameter \(\zeta\) in the stress equations?,"\[
+\zeta = \frac{1 + \sin \phi}{1 - \sin \phi}
+\]",Tunneling and roadway engineering
+What differential equation governs the Airy function \(F(r)\) in the context of stress analysis around a tunnel?,"\[
+\frac{\mathrm{d}^2 F}{\mathrm{d} r^2} - \zeta \frac{1}{r} \frac{\mathrm{d} F}{\mathrm{d} r} - \sigma_c = 0
+\]",Tunneling and roadway engineering
+What is the primary focus of the technical discussion regarding tunnel support?,The focus is on the role of geology in the design and construction of tunnel support systems.,Tunneling and roadway engineering
+What is the primary focus of research on deep mountain tunnels conducted in the early 20th century?,"The construction of long, deep mountain tunnels.",Tunneling and roadway engineering
+What topics are covered in the 1961 chapter on tunneling in a civil engineering reference work?,Tunnels and tunneling techniques in Switzerland.,Tunneling and roadway engineering
+What is the purpose of the Austrian tunnelling method?,"The Austrian tunnelling method aims to improve tunnel excavation safety and efficiency through controlled, sequential excavation and support installation.",Tunneling and roadway engineering
+What is the significance of buckling in steel tunnel linings?,"- Buckling can cause structural failure of steel linings under compressive stresses.  
+- It represents a critical failure mode that compromises tunnel stability.  
+- Proper design and reinforcement are necessary to prevent buckling in high-stress conditions.",Tunneling and roadway engineering
+What is the focus of geotechnical instrumentation in tunnel construction and monitoring?,Performance monitoring and construction control of tunnels using geotechnical instruments.,Tunneling and roadway engineering
+What are the primary objectives of terrain analysis in site characterization?,"To identify and classify landforms, soils, rocks, and natural hazards, and to determine areas requiring more detailed investigations.",Tunneling and roadway engineering
+"What are the two levels of terrain analysis in site characterization, and what are their primary functions?","The two levels are: (1) desktop analysis using aerial photography to define terrain attributes, and (2) ground reconnaissance involving field mapping to verify and refine these observations.",Tunneling and roadway engineering
+What slope percentage is generally considered indicative of steep terrain for reconnaissance purposes?,"A slope greater than 50%, approximately equivalent to 27 degrees.",Tunneling and roadway engineering
+What is the role of a terrain hazard map in the process of site characterization?,"To delineate areas with potential natural hazards, geological risks, suitable construction materials, and optimal locations for dam sites.",Tunneling and roadway engineering
+What structural data should be collected regarding the host rock for effective mine planning?,"Structural data should encompass the depth of overburden, type and strength of cover, structural features related to development (faults, fractures, shears), presence of water, gas, or oil, host rock properties (rock type, strength, faults, shear zones), porosity, permeability, swelling-clay or shale interbedding, rock quality designation (RQD or equivalent), host rock classification systems (e.g., RMR or Q-system), temperature conditions, and acid-generating potential.",Tunneling and roadway engineering
+What are the primary tunneling techniques employed in decline and shaft construction within underground mining operations?,"The main techniques include traditional drill-and-blast methods and mechanized approaches such as blind shaft boring, raise drilling, V-Mole, and conventional shaft sinking.",Tunneling and roadway engineering
+How do safety considerations differ between shaft construction methods like blind shaft boring and raise drilling?,"Blind shaft boring involves underground operators working behind shields with minimal exposure to large moving equipment, whereas raise drilling requires underground labor for setup and mucking operations, with safety depending on specific method procedures and equipment used.",Tunneling and roadway engineering
+What was the average weekly advance rate achieved in a tunneling project under permafrost conditions?,The average weekly advance rate was approximately 103 meters (338 feet) per week.,Tunneling and roadway engineering
+Which key equipment and techniques contributed to high-speed tunnel development in the project?,"The contributing factors included:  
+- Side-tipping loaders  
+- Tunnel-sized trucks enabling three-point turns  
+- Fully instrumented drilling equipment with navigation systems  
+- Use of drill steels measuring 5.8 meters (19 feet) in length  
+- Logging, emulsion blasting, rapid-setting shotcrete  
+- A skilled workforce achieving over 100 meters (328 feet) of advance per week",Tunneling and roadway engineering
+What was the maximum weekly advance and the cross-sectional area of the tunnel achieved in the project?,"The maximum weekly advance was 150.1 meters (492.5 feet), with a tunnel cross-sectional area of approximately 414 square meters (4,460 square feet).",Tunneling and roadway engineering
+"What is a tunnel boring machine (TBM), and what is its primary function?","A TBM is a device used to excavate tunnels with a circular cross section through various soil and rock strata, pressing against the face with disc cutters and removing muck via buckets.",Tunneling and roadway engineering
+What are the main classifications of TBMs based on their design?,"Open-type machines, shielded-type machines, and soft-ground machines.",Tunneling and roadway engineering
+What are common features shared by all types of Tunnel Boring Machines (TBMs)?,"All TBMs are equipped with a rotating cutterhead that presses against the rock face, utilizes disc cutters for excavation, performs muck removal using buckets or conveyor systems, and is supported by a main bearing with a thrust system comprising cylinders.",Tunneling and roadway engineering
+Why are shielded-type TBMs rarely employed in mining operations?,"Because the removal of the shields is challenging, limiting their practicality in mining applications.",Tunneling and roadway engineering
+"What is a gripper shield TBM, and what is its primary function?","A gripper shield TBM is a type of shielded machine designed to actively support the ground from the cutterhead to behind the TBM, enabling the installation of rock support in various geological conditions.",Tunneling and roadway engineering
+In which geological conditions are most TBMs utilized in mining?,They are primarily used in moderate to hard rock formations.,Tunneling and roadway engineering
+What are the key considerations when selecting a TBM system for a mining project?,"Factors include rock types, rock strength parameters, rock mass characteristics, tunnel diameter, support requirements, water and gas conditions, geological profile, and mucking system capabilities.",Tunneling and roadway engineering
+What is the typical diameter range of tunnel boring machines (TBMs) used in mining operations?,The diameter of TBMs generally ranges from approximately 1.7 meters to about 7.6 meters (7 to 25 feet).,Tunneling and roadway engineering
+Describe the function of tunnel boring machines (TBMs) in mining tunneling schemes.,"TBMs excavate tunnels through rock or soil by rotating cutters, enabling safe and efficient underground development.",Tunneling and roadway engineering
+What factors influence the prediction of TBM advance rate based on cutterhead design?,"Factors include cutterhead design parameters, rock properties, and specific energy requirements.",Tunneling and roadway engineering
+How does specific energy (SE) relate to TBM performance prediction?,Specific energy (SE) measures the energy needed to cut a unit volume of rock and is used to estimate TBM advance rates.,Tunneling and roadway engineering
+"What are the main types of tunnel boring machines (TBMs) used in underground mining, and how are they classified?","The primary types of TBMs include full-face tunnel boring systems and double-shield TBMs. They are classified based on design features such as shield type, size, and specific application requirements.",Tunneling and roadway engineering
+What are the advantages and disadvantages of using tunnel boring machines (TBMs) compared to drill-and-blast methods?,"Advantages of TBMs include improved ventilation, elimination of blast fumes and vibrations, and higher advance rates. Disadvantages encompass high capital costs, large components that are challenging to transport, and limited suitability in certain ground conditions.",Tunneling and roadway engineering
+What are the key design features of open-type tunnel boring machines (TBMs)?,"Open-type TBMs are characterized by a circular cross section, open gripper design, and are suitable for specific ground conditions, facilitating excavation and muck removal.",Tunneling and roadway engineering
