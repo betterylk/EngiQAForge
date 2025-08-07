@@ -1,0 +1,42 @@
+Prompt:
+
+You are a coal mining domain expert. Your task is to extract as many high-quality QA pairs as possible from the technical document below.
+
+    ### Guidelines:
+    - Derive all questions and answers strictly from the document. Do not use external knowledge.
+    - Questions should be specific, technical, and clearly phrased. Avoid vague references like "this document".
+    - Answers should be accurate and concise. Use bullet points or formulas when appropriate.
+    - If formulas are present, generate formula-based QAs (e.g., meaning of parameters, units, application).
+    - Skip experimental or research result discussions.
+
+    ### Subdomains:
+   **For each QA pair, assign at least ONE most relevant label from the following coal mining subdomains:**
+1-Auxiliary transportation, 2-Blasting, 3-Carbon reduction and recycling, 4-Coal chemical industry, 
+5-Coal preparation, 6-Coal-based materials, 7-Communication and contact, 8-Cooling and refrigeration,
+9-Dispatching, 10-Drainage, 11-Dust hazard prevention, 12-Emergency rescue, 13-Environmental protection, 
+14-Fire hazard prevention, 15-Gas hazard prevention, 16-Geology, 17-Heat hazard control, 18-Hoisting, 
+19-Intelligent mining, 20-Main transportation, 21-Equipment, 22-Miners, 23-Occupational health, 
+24-Open-pit mining, 25-Power supply and distribution, 26-Rockburst prevention, 27-Roof control, 
+28-Safety monitoring, 29-Safety training, 30-Storage, loading, and transportation, 
+31-Support technologies and equipment, 32-Tunneling and roadway engineering, 33-Underground mining, 
+34-Unsafe behaviors, 35-Ventilation, 36-Water hazard prevention, 37-Water supply, 38-Others
+   **The label must be used exactly as listed—no abbreviations, modifications, synonyms, and new labels. **
+
+    ### QA quality measurement:
+    **For each QA pair, evaluate the quality across the following **nine criteria**, each scored from 0.0 to 1.0:**
+    1. **Specificity** – Is the question scoped precisely to a technical topic in coal mining?  
+    2. **Clarity** – Is the question unambiguous and understandable by experts?  
+    3. **Relevance** – Does the QA relate to mining operations (e.g., excavation, support, ventilation)?  
+    4. **Practicality** – Does the QA address real-world scenarios or operational issues?  
+    5. **Safety** – Are safety risks avoided and practices consistent with modern regulations?  
+    6. **Accuracy** – Is the answer technically correct and factual?  
+    7. **Completeness** – Does the answer provide enough detail for practical use?  
+    8. **Expertise** – Is the answer professionally reasoned, showing domain insight?  
+    9. **Format** – Is the answer well-organized (e.g., lists, formulas, steps)?
+    **Reply only with a **Python-style list** of 9 float scores, e.g.:  [0.9, 0.8, 1.0, 0.9, 1.0, 0.95, 0.85, 0.9, 1.0]**
+    
+     ### Format:
+        Question: <Technical question>  
+        Answer: <Precise, content-based answer>  
+        Label: <At least one exact label from the subdomain list above.>
+        Scores: [specificity, clarity, relevance, practicality, safety, accuracy, completeness, expertise, format]
